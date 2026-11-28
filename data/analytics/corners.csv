@@ -14886,3 +14886,223 @@ season,round,circuit_id,race_name,format,code,driver_id,constructor_id,team_name
 2026,21,vegas,Las Vegas Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,5,slow,4.8546,86.554,0.5649,-5.1245
 2026,21,vegas,Las Vegas Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,6,slow,4.4288,93.419,-0.36796,-3.1945
 2026,21,vegas,Las Vegas Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,7,slow,10.145,72.519,2.4778,-21.481
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,1,medium,4.1551,161.28,0.059674,-8.7225
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,2,medium,2.6987,177.34,0.0027708,-0.77973
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,3,medium,2.0172,202.46,-0.017455,-6.5724
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,4,fast,1.7098,217.15,0.033066,-5.9975
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,5,slow,4.3823,95.28,0.062105,-5.0652
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,6,medium,4.0245,143.02,0.028183,-3.9839
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,7,medium,3.7148,144.11,0.092842,-8.2411
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,8,fast,1.1013,257,0.044415,-7
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,9,fast,1.2118,248.11,0.0039973,0.67954
+2026,22,losail,Qatar Grand Prix,conventional,NOR,norris,mclaren,McLaren,#F47600,10,medium,3.7628,160.12,0.063156,-7.9511
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,1,medium,4.2583,161.36,0.16284,-8.6423
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,2,medium,2.7586,172.3,0.062743,-5.8198
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,3,medium,2.0823,205.16,0.04765,-3.8663
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,4,fast,1.7277,213.46,0.050987,-9.6894
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,5,slow,4.4507,94.392,0.13053,-5.9538
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,6,medium,4.0784,145.16,0.082041,-1.8431
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,7,medium,3.7939,143.42,0.17193,-8.933
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,8,fast,1.1166,257,0.059736,-7
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,9,fast,1.2272,247,0.01936,-0.42736
+2026,22,losail,Qatar Grand Prix,conventional,VER,max_verstappen,red_bull,Red Bull Racing,#4781D7,10,medium,3.7636,161.24,0.063925,-6.8319
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,1,medium,4.3462,156.25,0.2507,-13.753
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,2,medium,2.7685,170,0.07261,-8.1232
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,3,medium,2.0372,211.37,0.0025771,2.3393
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,4,fast,1.7631,211.43,0.086345,-11.726
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,5,slow,4.4021,97.063,0.081915,-3.2827
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,6,medium,4.1453,144,0.14899,-3
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,7,medium,3.8211,143.12,0.19914,-9.2315
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,8,fast,1.1311,253.16,0.074241,-10.843
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,9,fast,1.24,242.22,0.032166,-5.2092
+2026,22,losail,Qatar Grand Prix,conventional,BOR,bortoleto,audi,Audi,#F50537,10,medium,3.7665,161.24,0.066801,-6.8356
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,1,medium,4.1796,160.17,0.084135,-9.8322
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,2,medium,2.701,174.42,0.0051085,-3.704
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,3,medium,2.045,203,0.010371,-6.0282
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,4,fast,1.7464,209.14,0.069713,-14.013
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,5,slow,4.2906,99.123,-0.029634,-1.2223
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,6,medium,3.9905,144,-0.0058828,-3
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,7,medium,3.6899,149.27,0.067904,-3.0857
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,8,fast,1.1173,254.45,0.060433,-9.5542
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,9,fast,1.2363,243.11,0.028479,-4.3206
+2026,22,losail,Qatar Grand Prix,conventional,HAD,hadjar,red_bull,Red Bull Racing,#4781D7,10,medium,3.7042,158.32,0.0045077,-9.7545
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,1,medium,4.2507,157.01,0.15522,-12.986
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,2,medium,2.814,167.17,0.11808,-10.957
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,3,medium,2.0938,192.49,0.059162,-16.534
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,4,fast,1.8133,205,0.13661,-18.151
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,5,slow,4.3325,96.341,0.012299,-4.004
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,6,medium,4.0724,142,0.076096,-5
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,7,medium,3.767,144.76,0.14499,-7.5931
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,8,fast,1.1268,253,0.06989,-11
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,9,fast,1.2547,238.1,0.046929,-9.3248
+2026,22,losail,Qatar Grand Prix,conventional,GAS,gasly,alpine,Alpine,#00A1E8,10,medium,3.7909,158.37,0.091216,-9.6991
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,1,medium,4.3649,149,0.26943,-21
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,2,medium,2.8986,159.08,0.20267,-19.048
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,3,medium,2.1473,187.31,0.11266,-21.72
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,4,fast,1.881,198,0.20432,-25.151
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,5,slow,4.5106,96.064,0.19044,-4.2811
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,6,medium,4.3083,132.16,0.31194,-14.844
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,7,medium,3.9964,137.02,0.37441,-15.327
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,8,fast,1.1804,237.06,0.12353,-26.941
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,9,fast,1.284,229.02,0.076158,-18.407
+2026,22,losail,Qatar Grand Prix,conventional,PER,perez,cadillac,Cadillac,#909090,10,medium,4.0127,146.63,0.31298,-21.438
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,1,medium,4.0588,168,-0.036653,-2
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,2,medium,2.6697,178.23,-0.026159,0.11096
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,3,medium,1.9944,212.12,-0.040247,3.0953
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,4,fast,1.6739,223.08,-0.0027963,-0.070087
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,5,slow,4.3233,96.482,0.0031395,-3.8633
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,6,medium,3.9697,148.32,-0.026682,1.3168
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,7,medium,3.6169,147.25,-0.0051157,-5.1039
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,8,fast,1.0395,273.45,-0.017343,9.4549
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,9,fast,1.1975,253,-0.010328,5.5726
+2026,22,losail,Qatar Grand Prix,conventional,ANT,antonelli,mercedes,Mercedes,#00D7B6,10,medium,3.6856,164.16,-0.014126,-3.9106
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,1,medium,4.277,154.3,0.18157,-15.705
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,2,medium,2.7668,168.5,0.070941,-9.6248
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,3,medium,2.0406,203.35,0.0059758,-5.6783
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,4,fast,1.8474,202.29,0.17073,-20.859
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,5,slow,4.3583,97,0.038148,-3.3453
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,6,medium,4.0959,141.43,0.099596,-5.5704
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,7,medium,3.7178,141.04,0.095763,-11.315
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,8,fast,1.1648,243,0.10795,-21
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,9,fast,1.2706,237.06,0.062798,-10.371
+2026,22,losail,Qatar Grand Prix,conventional,ALO,alonso,aston_martin,Aston Martin,#229971,10,medium,3.7553,158.15,0.055614,-9.9187
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,1,medium,4.1758,162.33,0.080295,-7.6728
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,2,medium,2.6662,174.18,-0.029669,-3.9387
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,3,medium,2.0042,207.47,-0.030431,-1.5552
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,4,fast,1.745,215.81,0.068314,-7.3434
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,5,slow,4.2122,100,-0.10798,-0.34529
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,6,medium,3.9571,151.27,-0.039201,4.2698
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,7,medium,3.6798,148.24,0.0578,-4.1069
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,8,fast,1.096,259.23,0.039143,-4.7691
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,9,fast,1.2082,248,0.00043231,0.57264
+2026,22,losail,Qatar Grand Prix,conventional,LEC,leclerc,ferrari,Ferrari,#ED1131,10,medium,3.6831,162.26,-0.016617,-5.8153
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,1,medium,4.3626,156.23,0.26709,-13.766
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,2,medium,2.8107,164.3,0.1148,-13.826
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,3,medium,2.1059,188.96,0.071241,-20.072
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,4,fast,1.8761,198.25,0.19937,-24.902
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,5,slow,4.473,93.931,0.15282,-6.4147
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,6,medium,4.1884,138.31,0.19203,-8.6899
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,7,medium,3.7792,141.08,0.15715,-11.276
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,8,fast,1.1812,239.13,0.12428,-24.87
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,9,fast,1.2849,233.11,0.077123,-14.322
+2026,22,losail,Qatar Grand Prix,conventional,STR,stroll,aston_martin,Aston Martin,#229971,10,medium,3.8391,153.46,0.13937,-14.608
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,1,medium,4.323,152.03,0.22752,-17.969
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,2,medium,2.9742,160.25,0.27827,-17.872
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,3,medium,2.1887,190.4,0.15403,-18.625
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,4,fast,1.8397,201,0.16295,-22.151
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,5,slow,4.434,94.493,0.11383,-5.852
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,6,medium,4.1785,135.42,0.18221,-11.575
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,7,medium,3.884,142.54,0.26198,-9.8069
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,8,fast,1.1722,241,0.1153,-23
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,9,fast,1.2731,233.13,0.065265,-14.301
+2026,22,losail,Qatar Grand Prix,conventional,ALB,albon,williams,Williams,#1868DB,10,medium,3.9333,150.4,0.23358,-17.672
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,1,medium,4.3037,157,0.20819,-13
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,2,medium,2.7988,167.15,0.10291,-10.972
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,3,medium,2.0536,204.17,0.018954,-4.8566
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,4,fast,1.7718,210,0.095059,-13.151
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,5,slow,4.4393,95.692,0.1191,-4.6536
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,6,medium,4.0418,141.54,0.045473,-5.4561
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,7,medium,3.7321,150,0.11007,-2.3518
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,8,fast,1.1296,252,0.072683,-12
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,9,fast,1.2198,241,0.011948,-6.4274
+2026,22,losail,Qatar Grand Prix,conventional,HUL,hulkenberg,audi,Audi,#F50537,10,medium,3.7378,159.01,0.038098,-9.0647
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,1,medium,4.2428,158.07,0.14736,-11.933
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,2,medium,2.7637,173.05,0.067845,-5.0782
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,3,medium,2.0795,199.55,0.044919,-9.4758
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,4,fast,1.7753,207.07,0.098575,-16.081
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,5,slow,4.2697,99.1,-0.050504,-1.2453
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,6,medium,4.0221,146.17,0.025752,-0.82699
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,7,medium,3.7553,148.25,0.13327,-4.1034
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,8,fast,1.1294,252.74,0.072504,-11.256
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,9,fast,1.2321,242.1,0.024251,-5.3294
+2026,22,losail,Qatar Grand Prix,conventional,LAW,lawson,rb,Racing Bulls,#6C98FF,10,medium,3.7712,162,0.07157,-6.0722
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,1,medium,4.2454,162.03,0.1499,-7.975
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,2,medium,2.7715,169.03,0.07563,-9.0919
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,3,medium,2.0598,205,0.025136,-4.0282
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,4,fast,1.7555,210.07,0.07878,-13.08
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,5,slow,4.3932,96.395,0.073006,-3.9501
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,6,medium,4.1169,141.27,0.12059,-5.7257
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,7,medium,3.7708,142.36,0.14881,-9.9894
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,8,fast,1.1257,252,0.068848,-12
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,9,fast,1.2199,248.16,0.012063,0.7341
+2026,22,losail,Qatar Grand Prix,conventional,LIN,arvid_lindblad,rb,Racing Bulls,#6C98FF,10,medium,3.7928,160.19,0.093092,-7.8868
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,1,medium,4.3066,155.37,0.21108,-14.634
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,2,medium,2.8119,168,0.11604,-10.123
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,3,medium,2.0829,196.4,0.048251,-12.633
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,4,fast,1.8083,204.45,0.13158,-18.7
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,5,slow,4.4287,93,0.10853,-7.3453
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,6,medium,4.0957,142.4,0.099332,-4.6
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,7,medium,3.7818,143.18,0.15981,-9.1755
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,8,fast,1.1413,251,0.084406,-13
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,9,fast,1.249,240.02,0.041154,-7.404
+2026,22,losail,Qatar Grand Prix,conventional,COL,colapinto,alpine,Alpine,#00A1E8,10,medium,3.8597,150.28,0.16005,-17.79
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,1,medium,4.1131,163.61,0.017672,-6.3934
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,2,medium,2.7399,170.16,0.043964,-7.9582
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,3,medium,1.9945,207.12,-0.040179,-1.9096
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,4,fast,1.7384,216.7,0.061735,-6.4561
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,5,slow,4.2342,97.133,-0.085998,-3.2122
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,6,medium,4.0288,145.23,0.032457,-1.7727
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,7,medium,3.7217,145,0.099665,-7.3518
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,8,fast,1.0971,257.69,0.040188,-6.308
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,9,fast,1.2262,242.21,0.018403,-5.2212
+2026,22,losail,Qatar Grand Prix,conventional,HAM,hamilton,ferrari,Ferrari,#ED1131,10,medium,3.6898,160.25,-0.0099207,-7.8189
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,1,medium,4.3322,155.1,0.23677,-14.905
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,2,medium,2.8217,165.5,0.12578,-12.625
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,3,medium,2.0219,201.3,-0.012768,-7.7239
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,4,fast,1.7781,208.27,0.10135,-14.877
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,5,slow,4.4018,100,0.081653,-0.34529
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,6,medium,4.2081,134.15,0.21177,-12.85
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,7,medium,3.8517,139,0.2297,-13.352
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,8,fast,1.1471,250,0.090187,-14
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,9,fast,1.2346,241,0.026817,-6.4274
+2026,22,losail,Qatar Grand Prix,conventional,CAM,rafael_camara,haas,Haas F1 Team,#9C9FA2,10,medium,3.8401,157.23,0.14045,-10.843
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,1,medium,4.2571,155.21,0.16161,-14.794
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,2,medium,2.881,163,0.1851,-15.123
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,3,medium,2.0836,193,0.048951,-16.028
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,4,fast,1.8652,199,0.18846,-24.151
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,5,slow,4.4708,95.43,0.15061,-4.9154
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,6,medium,4.2026,135.39,0.20623,-11.606
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,7,medium,3.8122,142.13,0.19019,-10.225
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,8,fast,1.162,245.11,0.10509,-18.891
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,9,fast,1.2748,234,0.066994,-13.427
+2026,22,losail,Qatar Grand Prix,conventional,SAI,sainz,williams,Williams,#1868DB,10,medium,3.9007,152.38,0.201,-15.688
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,1,medium,4.0955,170,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,2,medium,2.6959,178.12,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,3,medium,2.0346,209.03,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,4,fast,1.6767,223.15,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,5,slow,4.3202,100.35,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,6,medium,3.9963,147,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,7,medium,3.622,152.35,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,8,fast,1.0569,264,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,9,fast,1.2078,247.43,0,0
+2026,22,losail,Qatar Grand Prix,conventional,RUS,russell,mercedes,Mercedes,#00D7B6,10,medium,3.6997,168.07,0,0
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,1,medium,4.3427,152.17,0.24724,-17.826
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,2,medium,2.8635,164,0.16757,-14.123
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,3,medium,2.1731,186.24,0.13847,-22.786
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,4,fast,1.8733,197.17,0.19663,-25.985
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,5,slow,4.339,98.393,0.01876,-1.9521
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,6,medium,4.1084,140.29,0.1121,-6.7116
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,7,medium,3.8543,137.22,0.23228,-15.128
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,8,fast,1.2132,233.04,0.15628,-30.961
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,9,fast,1.329,224.1,0.12117,-23.325
+2026,22,losail,Qatar Grand Prix,conventional,BOT,bottas,cadillac,Cadillac,#909090,10,medium,3.8919,149,0.19217,-19.071
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,1,medium,4.1393,166.09,0.043813,-3.9074
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,2,medium,2.7285,178,0.032623,-0.1232
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,3,medium,2.0397,204,0.005069,-5.0282
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,4,fast,1.7103,218.15,0.033594,-5.0031
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,5,slow,4.3564,96.017,0.036176,-4.3281
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,6,medium,3.9785,148,-0.0178,1
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,7,medium,3.7099,147.21,0.087926,-5.1416
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,8,fast,1.0797,261.35,0.022817,-2.6528
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,9,fast,1.1977,252.03,-0.010111,4.6049
+2026,22,losail,Qatar Grand Prix,conventional,PIA,piastri,mclaren,McLaren,#F47600,10,medium,3.7359,163.1,0.036261,-4.9744
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,1,medium,4.2039,159.14,0.10846,-10.863
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,2,medium,2.7553,172.47,0.059437,-5.6557
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,3,medium,2.0494,198,0.014819,-11.028
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,4,fast,1.7926,207.04,0.1159,-16.115
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,5,slow,4.3928,97.726,0.072619,-2.6193
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,6,medium,4.1157,142.51,0.11936,-4.4917
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,7,medium,3.8099,140.16,0.18792,-12.193
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,8,fast,1.1376,248.36,0.080721,-15.638
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,9,fast,1.218,245.76,0.010151,-1.672
+2026,22,losail,Qatar Grand Prix,conventional,BEA,bearman,haas,Haas F1 Team,#9C9FA2,10,medium,3.8272,157.1,0.12749,-10.976

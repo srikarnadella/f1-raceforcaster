@@ -1,31 +1,31 @@
 circuit_id,estimate,current_era_mean,current_era_races,previous_era_mean,scaled_previous,profile_model,method,metric
-albert_park,0.4967,0.5345,1,0.4151,0.4589,0.5751,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-americas,0.8079,0.7321,1,0.7991,0.8836,0.7693,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-bahrain,0.6547,,0,0.5921,0.6547,0.6279,previous era × era factor,overtakes_per_lap
-baku,0.6886,0.7647,1,0.5539,0.6125,0.8278,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-catalunya,0.5585,0.4091,1,0.6402,0.7078,0.7334,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-hungaroring,0.4655,0.4571,1,0.4286,0.4739,0.5913,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+albert_park,0.4967,0.5345,1,0.4151,0.4589,0.5731,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+americas,0.8079,0.7321,1,0.7991,0.8836,0.7691,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+bahrain,0.6547,,0,0.5921,0.6547,0.6285,previous era × era factor,overtakes_per_lap
+baku,0.6886,0.7647,1,0.5539,0.6125,0.8269,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+catalunya,0.5585,0.4091,1,0.6402,0.7078,0.7338,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+hungaroring,0.4655,0.4571,1,0.4286,0.4739,0.5912,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
 imola,0.4797,,0,0.4339,0.4797,0.6869,previous era × era factor,overtakes_per_lap
-interlagos,0.7485,0.9014,1,0.5387,0.5956,0.4993,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-jeddah,0.6192,,0,0.56,0.6192,0.8448,previous era × era factor,overtakes_per_lap
-losail,0.4979,,0,0.4503,0.4979,0.5956,previous era × era factor,overtakes_per_lap
-madring,0.5424,0.4912,1,,,0.5936,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-marina_bay,0.4423,0.4355,1,0.4061,0.449,0.5317,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-miami,0.7796,0.8947,1,0.6009,0.6644,0.8302,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+interlagos,0.7485,0.9014,1,0.5387,0.5956,0.5005,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+jeddah,0.6192,,0,0.56,0.6192,0.8445,previous era × era factor,overtakes_per_lap
+losail,0.4979,,0,0.4503,0.4979,0.6048,previous era × era factor,overtakes_per_lap
+madring,0.5413,0.4912,1,,,0.5914,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+marina_bay,0.4423,0.4355,1,0.4061,0.449,0.5328,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+miami,0.7796,0.8947,1,0.6009,0.6644,0.8307,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
 monaco,0.07166,0.05128,1,0.08323,0.09203,0.3948,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-monza,0.8899,1.17,1,0.5516,0.6099,0.8289,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-red_bull_ring,0.5053,0.4366,1,0.5191,0.5739,0.6164,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+monza,0.8899,1.17,1,0.5516,0.6099,0.8265,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+red_bull_ring,0.5053,0.4366,1,0.5191,0.5739,0.6165,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
 ricard,0.4798,,0,0.434,0.4798,,previous era × era factor,overtakes_per_lap
-rodriguez,0.5031,0.3521,1,0.5915,0.6541,0.9382,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-sepang,0.7496,0.8727,1,,,0.6264,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-shanghai,0.8714,1.071,1,0.6071,0.6713,0.7986,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-silverstone,0.5622,0.5769,1,0.4952,0.5475,0.5567,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-spa,0.7829,0.8182,1,0.6761,0.7476,0.8685,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-suzuka,0.6004,0.6981,1,0.4547,0.5027,0.3749,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+rodriguez,0.5031,0.3521,1,0.5915,0.6541,0.9412,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+sepang,0.7493,0.8727,1,,,0.626,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+shanghai,0.8714,1.071,1,0.6071,0.6713,0.7977,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+silverstone,0.5622,0.5769,1,0.4952,0.5475,0.5554,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+spa,0.7829,0.8182,1,0.6761,0.7476,0.8711,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+suzuka,0.6004,0.6981,1,0.4547,0.5027,0.375,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
 vegas,1.841,2.54,1,1.033,1.143,1.08,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-villeneuve,0.4954,0.4853,1,0.4571,0.5055,0.7623,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
-yas_marina,0.9198,,0,0.8319,0.9198,0.8028,previous era × era factor,overtakes_per_lap
-zandvoort,0.4502,0.4167,1,0.4375,0.4837,0.5221,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+villeneuve,0.4954,0.4853,1,0.4571,0.5055,0.7634,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
+yas_marina,0.9198,,0,0.8319,0.9198,0.8037,previous era × era factor,overtakes_per_lap
+zandvoort,0.4502,0.4167,1,0.4375,0.4837,0.5217,"1 race(s) under these rules, shrunk toward the scaled prior",overtakes_per_lap
 albert_park,22.71,23.42,1,20.71,22.01,,"1 race(s) under these rules, shrunk toward the scaled prior",pit_loss_s
 americas,22.73,22.02,1,22.07,23.44,,"1 race(s) under these rules, shrunk toward the scaled prior",pit_loss_s
 bahrain,26.76,,0,25.19,26.76,,previous era × era factor,pit_loss_s
@@ -78,32 +78,32 @@ vegas,1.424,1,1,1.667,1.849,,"1 race(s) under these rules, shrunk toward the sca
 villeneuve,0.9245,0,1,1.667,1.849,,"1 race(s) under these rules, shrunk toward the scaled prior",sc_rate
 yas_marina,0.3698,,0,0.3333,0.3698,,previous era × era factor,sc_rate
 zandvoort,1.109,0,1,2,2.219,,"1 race(s) under these rules, shrunk toward the scaled prior",sc_rate
-albert_park,242.3,240,1,248.2,244.5,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-americas,207.8,208.6,1,210.2,207,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-bahrain,212.7,,0,216,212.7,,previous era × era factor,avg_speed_kmh
-baku,209.1,208.9,1,212.5,209.3,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-catalunya,226.6,223.7,1,233,229.5,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-hungaroring,203.4,202.6,1,207.4,204.3,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-imola,231.9,,0,235.4,231.9,,previous era × era factor,avg_speed_kmh
+albert_park,242.3,240,1,248.2,244.6,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+americas,207.9,208.6,1,210.2,207.1,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+bahrain,212.8,,0,216,212.8,,previous era × era factor,avg_speed_kmh
+baku,209.1,208.9,1,212.5,209.4,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+catalunya,226.6,223.7,1,233,229.6,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+hungaroring,203.5,202.6,1,207.4,204.4,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+imola,232,,0,235.4,232,,previous era × era factor,avg_speed_kmh
 interlagos,190,176.2,1,206.9,203.8,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-jeddah,247.3,,0,251,247.3,,previous era × era factor,avg_speed_kmh
-losail,235.1,,0,238.6,235.1,,previous era × era factor,avg_speed_kmh
+jeddah,247.4,,0,251,247.4,,previous era × era factor,avg_speed_kmh
+losail,236.4,237.7,1,238.6,235.2,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
 madring,209.4,209.4,1,,,,1 race(s) under these rules,avg_speed_kmh
 marina_bay,192.7,192.5,1,195.8,192.9,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-miami,218.8,219.2,1,221.7,218.4,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-monaco,164.2,163.6,1,167.3,164.8,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-monza,258,259,1,260.9,257,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-red_bull_ring,235.9,234.1,1,241.2,237.6,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+miami,218.8,219.2,1,221.7,218.5,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+monaco,164.3,163.6,1,167.3,164.9,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+monza,258.1,259,1,260.9,257.1,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+red_bull_ring,235.9,234.1,1,241.2,237.7,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
 rodriguez,198.8,200,1,200.6,197.6,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
 sepang,207.4,207.4,1,,,,1 race(s) under these rules,avg_speed_kmh
 shanghai,209.6,211.4,1,211,207.9,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-silverstone,239.4,238,1,244.5,240.8,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-spa,235.8,239.7,1,235.5,232,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+silverstone,239.4,238,1,244.5,240.9,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+spa,235.9,239.7,1,235.5,232,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
 suzuka,225.8,218.6,1,236.5,233,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-vegas,230.4,236,1,228.2,224.8,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-villeneuve,211.6,214.5,1,211.8,208.6,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
-yas_marina,224,,0,227.4,224,,previous era × era factor,avg_speed_kmh
-zandvoort,215.2,214.2,1,219.4,216.1,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+vegas,230.4,236,1,228.2,224.9,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+villeneuve,211.6,214.5,1,211.8,208.7,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
+yas_marina,224.1,,0,227.4,224.1,,previous era × era factor,avg_speed_kmh
+zandvoort,215.2,214.2,1,219.4,216.2,,"1 race(s) under these rules, shrunk toward the scaled prior",avg_speed_kmh
 albert_park,0.03063,0.0351,1,0.0275,0.02615,,"1 race(s) under these rules, shrunk toward the scaled prior",race_deg
 americas,0.05924,0.0614,1,0.06003,0.05709,,"1 race(s) under these rules, shrunk toward the scaled prior",race_deg
 bahrain,0.1295,,0,0.1361,0.1295,,previous era × era factor,race_deg

@@ -2941,3 +2941,4 @@ season,round,circuit_id,race_name,format,session,constructor_id,team_name,team_c
 2026,22,losail,Qatar Grand Prix,conventional,FP2,rb,Racing Bulls,#6C98FF,MEDIUM,0.0659,23,False
 2026,22,losail,Qatar Grand Prix,conventional,FP2,red_bull,Red Bull Racing,#4781D7,MEDIUM,0.0449,18,False
 2026,22,losail,Qatar Grand Prix,conventional,FP2,williams,Williams,#1868DB,MEDIUM,0.1194,11,False
+2026,22,losail,Qatar Grand Prix,conventional,FP3,rb,Racing Bulls,#6C98FF,SOFT,0.5305,10,False

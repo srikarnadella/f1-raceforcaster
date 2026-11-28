@@ -619,3 +619,14 @@ season,round,circuit_id,constructor_id,team_name,team_colour,actual,proj_gap,ble
 2026,21,vegas,rb,Racing Bulls,#6C98FF,0.8254,0.9489,1.018,1.088,0.3505
 2026,21,vegas,red_bull,Red Bull Racing,#4781D7,0.2748,0.3623,0.3468,0.3313,0.5453
 2026,21,vegas,williams,Williams,#1868DB,1.805,2.089,2.345,2.602,2.505
+2026,22,losail,alpine,Alpine,#00A1E8,2.293,1.889,1.886,1.883,0.7093
+2026,22,losail,aston_martin,Aston Martin,#229971,3.691,4.297,3.834,3.372,3.735
+2026,22,losail,audi,Audi,#F50537,2.398,1.928,1.742,1.555,1.669
+2026,22,losail,cadillac,Cadillac,#909090,4.49,4.304,4.281,4.257,3.717
+2026,22,losail,ferrari,Ferrari,#ED1131,1.542,1.08,0.7877,0.4957,1.222
+2026,22,losail,haas,Haas F1 Team,#9C9FA2,2.047,2.239,2.196,2.152,2.478
+2026,22,losail,mclaren,McLaren,#F47600,0.5876,0.492,0.4471,0.4021,0.3738
+2026,22,losail,mercedes,Mercedes,#00D7B6,0,0,0,0,0
+2026,22,losail,rb,Racing Bulls,#6C98FF,1.637,0.9162,0.9844,1.053,0.8254
+2026,22,losail,red_bull,Red Bull Racing,#4781D7,0.7295,0.5584,0.441,0.3235,0.2748
+2026,22,losail,williams,Williams,#1868DB,3.274,2.674,2.585,2.496,1.805
