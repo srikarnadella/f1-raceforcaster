@@ -9206,3 +9206,25 @@ season,round,circuit_id,race_name,format,session,driver_id,code,constructor_id,t
 2026,22,losail,Qatar Grand Prix,conventional,Q,russell,RUS,mercedes,Mercedes,#00D7B6,81.695,30.098,27.514,24.008,320,5,SOFT,81.62,0,0
 2026,22,losail,Qatar Grand Prix,conventional,Q,sainz,SAI,williams,Williams,#1868DB,84.37,31.022,28.34,25.001,337,4,SOFT,84.363,3.2744,3.3607
 2026,22,losail,Qatar Grand Prix,conventional,Q,stroll,STR,aston_martin,Aston Martin,#229971,85.25,31.473,28.47,25.185,313,4,SOFT,85.128,4.3516,4.298
+2026,22,losail,Qatar Grand Prix,conventional,R,albon,ALB,williams,Williams,#1868DB,88.498,32.276,29.896,26.235,353,50,HARD,88.407,3.6191,3.7531
+2026,22,losail,Qatar Grand Prix,conventional,R,alonso,ALO,aston_martin,Aston Martin,#229971,89.309,32.631,30.041,26.609,343,31,MEDIUM,89.281,4.5687,4.7788
+2026,22,losail,Qatar Grand Prix,conventional,R,antonelli,ANT,mercedes,Mercedes,#00D7B6,85.407,31.185,28.947,25.077,351,53,HARD,85.209,0,0
+2026,22,losail,Qatar Grand Prix,conventional,R,arvid_lindblad,LIN,rb,Racing Bulls,#6C98FF,90.561,32.987,30.528,26.993,356,12,MEDIUM,90.508,6.0346,6.2188
+2026,22,losail,Qatar Grand Prix,conventional,R,bearman,BEA,haas,Haas F1 Team,#9C9FA2,87.744,32.222,29.534,25.726,349,51,HARD,87.482,2.7363,2.6676
+2026,22,losail,Qatar Grand Prix,conventional,R,bortoleto,BOR,audi,Audi,#F50537,87.928,32.187,29.905,25.687,340,50,MEDIUM,87.779,2.9517,3.0161
+2026,22,losail,Qatar Grand Prix,conventional,R,bottas,BOT,cadillac,Cadillac,#909090,90.563,33.02,30.298,26.94,346,49,HARD,90.258,6.037,5.9254
+2026,22,losail,Qatar Grand Prix,conventional,R,colapinto,COL,alpine,Alpine,#00A1E8,86.722,31.559,29.316,25.811,354,51,MEDIUM,86.686,1.5397,1.7334
+2026,22,losail,Qatar Grand Prix,conventional,R,gasly,GAS,alpine,Alpine,#00A1E8,87.292,32.042,29.311,25.532,351,51,HARD,86.885,2.2071,1.9669
+2026,22,losail,Qatar Grand Prix,conventional,R,hadjar,HAD,red_bull,Red Bull Racing,#4781D7,86.406,31.549,29.351,25.333,339,50,HARD,86.233,1.1697,1.2018
+2026,22,losail,Qatar Grand Prix,conventional,R,hamilton,HAM,ferrari,Ferrari,#ED1131,86.693,31.762,29.224,25.448,348,52,HARD,86.434,1.5057,1.4376
+2026,22,losail,Qatar Grand Prix,conventional,R,hulkenberg,HUL,audi,Audi,#F50537,87.533,32.001,29.665,25.762,345,51,MEDIUM,87.428,2.4893,2.6042
+2026,22,losail,Qatar Grand Prix,conventional,R,lawson,LAW,rb,Racing Bulls,#6C98FF,87.296,32.255,29.524,25.517,341,51,HARD,87.296,2.2118,2.4493
+2026,22,losail,Qatar Grand Prix,conventional,R,leclerc,LEC,ferrari,Ferrari,#ED1131,86.471,31.526,29.56,25.27,343,52,HARD,86.356,1.2458,1.3461
+2026,22,losail,Qatar Grand Prix,conventional,R,max_verstappen,VER,red_bull,Red Bull Racing,#4781D7,86.142,31.58,29.083,25.281,344,53,HARD,85.944,0.86059,0.86258
+2026,22,losail,Qatar Grand Prix,conventional,R,norris,NOR,mclaren,McLaren,#F47600,86.171,31.619,29.197,25.311,347,53,MEDIUM,86.127,0.89454,1.0774
+2026,22,losail,Qatar Grand Prix,conventional,R,perez,PER,cadillac,Cadillac,#909090,88.557,32.507,29.943,26.043,341,51,MEDIUM,88.493,3.6882,3.8541
+2026,22,losail,Qatar Grand Prix,conventional,R,piastri,PIA,mclaren,McLaren,#F47600,86.533,31.746,29.084,25.475,334,52,MEDIUM,86.305,1.3184,1.2862
+2026,22,losail,Qatar Grand Prix,conventional,R,rafael_camara,CAM,haas,Haas F1 Team,#9C9FA2,87.596,32.143,29.603,25.85,350,51,MEDIUM,87.596,2.563,2.8013
+2026,22,losail,Qatar Grand Prix,conventional,R,russell,RUS,mercedes,Mercedes,#00D7B6,86.444,31.478,29.197,25.418,341,52,HARD,86.093,1.2142,1.0374
+2026,22,losail,Qatar Grand Prix,conventional,R,sainz,SAI,williams,Williams,#1868DB,88.539,32.341,29.806,26.002,340,52,HARD,88.149,3.6671,3.4503
+2026,22,losail,Qatar Grand Prix,conventional,R,stroll,STR,aston_martin,Aston Martin,#229971,90.214,32.836,30.008,26.997,346,20,MEDIUM,89.841,5.6283,5.436

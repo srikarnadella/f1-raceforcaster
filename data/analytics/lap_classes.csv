@@ -1736,3 +1736,7 @@ season,round,circuit_id,race_name,format,session,category,laps
 2026,22,losail,Qatar Grand Prix,conventional,Q,cool,15
 2026,22,losail,Qatar Grand Prix,conventional,Q,invalid,171
 2026,22,losail,Qatar Grand Prix,conventional,Q,push,90
+2026,22,losail,Qatar Grand Prix,conventional,R,clean,753
+2026,22,losail,Qatar Grand Prix,conventional,R,invalid,97
+2026,22,losail,Qatar Grand Prix,conventional,R,lap1,22
+2026,22,losail,Qatar Grand Prix,conventional,R,traffic,263

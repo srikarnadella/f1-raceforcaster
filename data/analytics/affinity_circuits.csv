@@ -1,8 +1,8 @@
 circuit_id,f1,f2,cocluster,circuit_type
 albert_park,0.06357,0.09505,0,power / long straights
 americas,0.3846,0.1074,1,hot track
-bahrain,0.11,-0.3942,1,overtaking-friendly
-baku,-0.7995,-0.6751,3,overtaking-friendly
+bahrain,0.11,-0.3942,1,safety-car prone
+baku,-0.7995,-0.6751,3,safety-car prone
 catalunya,0.0578,0.1604,0,hot track
 hockenheimring,-0.4492,-0.7016,3,
 hungaroring,0.1432,0.2546,0,hot track
@@ -13,7 +13,7 @@ jeddah,-0.5822,-0.1883,3,power / long straights
 losail,0.2768,0.6528,0,power / long straights
 madring,0.2703,-1.012,1,hot track
 marina_bay,0.00321,-0.831,1,"stop-go, slow corners"
-miami,-0.03079,-0.1118,1,overtaking-friendly
+miami,-0.03079,-0.1118,1,safety-car prone
 monaco,-0.3359,-0.3357,3,"stop-go, slow corners"
 monza,0.08096,0.4219,0,power / long straights
 mugello,-0.5959,0.5169,0,
@@ -21,14 +21,14 @@ nurburgring,-1.705,-0.1486,3,
 portimao,-0.7215,0.3222,0,
 red_bull_ring,0.0314,0.763,0,hot track
 ricard,-0.4338,-0.513,3,
-rodriguez,0.655,-0.3585,1,overtaking-friendly
-sepang,-0.03876,-0.2245,1,overtaking-friendly
-shanghai,0.06611,-0.5538,1,overtaking-friendly
+rodriguez,0.655,-0.3585,1,safety-car prone
+sepang,-0.03876,-0.2245,1,safety-car prone
+shanghai,0.06611,-0.5538,1,safety-car prone
 silverstone,0.1334,0.3616,0,power / long straights
 sochi,-0.6013,-0.3302,3,
 spa,-0.1543,0.2895,0,power / long straights
 suzuka,-0.1168,-0.003354,0,medium-speed technical
-vegas,0.2035,0.6264,0,overtaking-friendly
-villeneuve,0.6285,-1.058,1,overtaking-friendly
+vegas,0.2035,0.6264,0,safety-car prone
+villeneuve,0.6285,-1.058,1,safety-car prone
 yas_marina,-0.4211,0.5373,0,power / long straights
-zandvoort,-0.007107,1.712,0,overtaking-friendly
+zandvoort,-0.007107,1.712,0,safety-car prone

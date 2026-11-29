@@ -2942,3 +2942,24 @@ season,round,circuit_id,race_name,format,session,constructor_id,team_name,team_c
 2026,22,losail,Qatar Grand Prix,conventional,FP2,red_bull,Red Bull Racing,#4781D7,MEDIUM,0.0449,18,False
 2026,22,losail,Qatar Grand Prix,conventional,FP2,williams,Williams,#1868DB,MEDIUM,0.1194,11,False
 2026,22,losail,Qatar Grand Prix,conventional,FP3,rb,Racing Bulls,#6C98FF,SOFT,0.5305,10,False
+2026,22,losail,Qatar Grand Prix,conventional,R,alpine,Alpine,#00A1E8,HARD,0.0132,78,True
+2026,22,losail,Qatar Grand Prix,conventional,R,alpine,Alpine,#00A1E8,MEDIUM,0.0521,20,True
+2026,22,losail,Qatar Grand Prix,conventional,R,aston_martin,Aston Martin,#229971,MEDIUM,0.1206,48,True
+2026,22,losail,Qatar Grand Prix,conventional,R,audi,Audi,#F50537,HARD,0.0291,41,True
+2026,22,losail,Qatar Grand Prix,conventional,R,audi,Audi,#F50537,MEDIUM,0.0588,57,True
+2026,22,losail,Qatar Grand Prix,conventional,R,cadillac,Cadillac,#909090,HARD,0.0972,79,True
+2026,22,losail,Qatar Grand Prix,conventional,R,cadillac,Cadillac,#909090,MEDIUM,0.2511,16,True
+2026,22,losail,Qatar Grand Prix,conventional,R,ferrari,Ferrari,#ED1131,HARD,0.0435,75,True
+2026,22,losail,Qatar Grand Prix,conventional,R,ferrari,Ferrari,#ED1131,MEDIUM,0.052,25,True
+2026,22,losail,Qatar Grand Prix,conventional,R,haas,Haas F1 Team,#9C9FA2,HARD,0.0526,49,True
+2026,22,losail,Qatar Grand Prix,conventional,R,haas,Haas F1 Team,#9C9FA2,MEDIUM,0.1209,49,True
+2026,22,losail,Qatar Grand Prix,conventional,R,mclaren,McLaren,#F47600,HARD,0.0335,44,True
+2026,22,losail,Qatar Grand Prix,conventional,R,mclaren,McLaren,#F47600,MEDIUM,0.0736,59,True
+2026,22,losail,Qatar Grand Prix,conventional,R,mercedes,Mercedes,#00D7B6,HARD,0.0787,85,True
+2026,22,losail,Qatar Grand Prix,conventional,R,mercedes,Mercedes,#00D7B6,MEDIUM,0.0395,18,True
+2026,22,losail,Qatar Grand Prix,conventional,R,rb,Racing Bulls,#6C98FF,HARD,0.033,36,True
+2026,22,losail,Qatar Grand Prix,conventional,R,rb,Racing Bulls,#6C98FF,MEDIUM,0.0906,22,True
+2026,22,losail,Qatar Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,HARD,0.0445,83,True
+2026,22,losail,Qatar Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,MEDIUM,0.0975,18,True
+2026,22,losail,Qatar Grand Prix,conventional,R,williams,Williams,#1868DB,HARD,0.0262,77,True
+2026,22,losail,Qatar Grand Prix,conventional,R,williams,Williams,#1868DB,MEDIUM,0.0052,22,True

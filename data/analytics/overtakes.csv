@@ -1494,3 +1494,25 @@ season,round,circuit_id,race_name,format,driver_id,overtakes,conceded
 2026,21,vegas,Las Vegas Grand Prix,conventional,russell,7,9
 2026,21,vegas,Las Vegas Grand Prix,conventional,sainz,2,3
 2026,21,vegas,Las Vegas Grand Prix,conventional,stroll,9,12
+2026,22,losail,Qatar Grand Prix,conventional,albon,10,4
+2026,22,losail,Qatar Grand Prix,conventional,alonso,9,1
+2026,22,losail,Qatar Grand Prix,conventional,antonelli,1,0
+2026,22,losail,Qatar Grand Prix,conventional,arvid_lindblad,4,3
+2026,22,losail,Qatar Grand Prix,conventional,bearman,0,8
+2026,22,losail,Qatar Grand Prix,conventional,bortoleto,2,7
+2026,22,losail,Qatar Grand Prix,conventional,bottas,8,1
+2026,22,losail,Qatar Grand Prix,conventional,colapinto,0,8
+2026,22,losail,Qatar Grand Prix,conventional,gasly,9,0
+2026,22,losail,Qatar Grand Prix,conventional,hadjar,3,8
+2026,22,losail,Qatar Grand Prix,conventional,hamilton,0,8
+2026,22,losail,Qatar Grand Prix,conventional,hulkenberg,1,9
+2026,22,losail,Qatar Grand Prix,conventional,lawson,1,10
+2026,22,losail,Qatar Grand Prix,conventional,leclerc,2,8
+2026,22,losail,Qatar Grand Prix,conventional,max_verstappen,2,0
+2026,22,losail,Qatar Grand Prix,conventional,norris,1,0
+2026,22,losail,Qatar Grand Prix,conventional,perez,1,7
+2026,22,losail,Qatar Grand Prix,conventional,piastri,1,0
+2026,22,losail,Qatar Grand Prix,conventional,rafael_camara,10,0
+2026,22,losail,Qatar Grand Prix,conventional,russell,1,0
+2026,22,losail,Qatar Grand Prix,conventional,sainz,9,0
+2026,22,losail,Qatar Grand Prix,conventional,stroll,8,1

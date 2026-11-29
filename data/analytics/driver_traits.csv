@@ -1766,3 +1766,25 @@ season,round,circuit_id,race_name,format,driver_id,deg_s_per_lap,consistency_s,s
 2026,21,vegas,Las Vegas Grand Prix,conventional,russell,-0.075097,0.47697,40
 2026,21,vegas,Las Vegas Grand Prix,conventional,sainz,-0.037685,0.44355,39
 2026,21,vegas,Las Vegas Grand Prix,conventional,stroll,-0.0079929,0.65059,41
+2026,22,losail,Qatar Grand Prix,conventional,albon,0.062856,0.72906,48
+2026,22,losail,Qatar Grand Prix,conventional,alonso,0.085545,0.45559,30
+2026,22,losail,Qatar Grand Prix,conventional,antonelli,0.057239,0.46372,52
+2026,22,losail,Qatar Grand Prix,conventional,arvid_lindblad,-0.0422,0.43368,9
+2026,22,losail,Qatar Grand Prix,conventional,bearman,0.069325,0.35864,49
+2026,22,losail,Qatar Grand Prix,conventional,bortoleto,0.03081,0.29861,48
+2026,22,losail,Qatar Grand Prix,conventional,bottas,0.10129,0.86187,46
+2026,22,losail,Qatar Grand Prix,conventional,colapinto,0.045186,0.41602,49
+2026,22,losail,Qatar Grand Prix,conventional,gasly,0.028951,0.53732,49
+2026,22,losail,Qatar Grand Prix,conventional,hadjar,0.071137,0.44103,49
+2026,22,losail,Qatar Grand Prix,conventional,hamilton,0.056323,0.33569,50
+2026,22,losail,Qatar Grand Prix,conventional,hulkenberg,0.070722,0.57399,50
+2026,22,losail,Qatar Grand Prix,conventional,lawson,0.062943,0.35442,49
+2026,22,losail,Qatar Grand Prix,conventional,leclerc,0.045038,0.35359,50
+2026,22,losail,Qatar Grand Prix,conventional,max_verstappen,0.051489,0.27813,52
+2026,22,losail,Qatar Grand Prix,conventional,norris,0.07121,0.42619,52
+2026,22,losail,Qatar Grand Prix,conventional,perez,0.15171,0.77619,49
+2026,22,losail,Qatar Grand Prix,conventional,piastri,0.050662,0.31157,51
+2026,22,losail,Qatar Grand Prix,conventional,rafael_camara,0.089026,0.70287,49
+2026,22,losail,Qatar Grand Prix,conventional,russell,0.086724,0.31558,51
+2026,22,losail,Qatar Grand Prix,conventional,sainz,0.010902,0.71571,51
+2026,22,losail,Qatar Grand Prix,conventional,stroll,0.20369,1.0787,18

@@ -1,0 +1,565 @@
+{
+ "season": 2026,
+ "round": 22,
+ "race_name": "Qatar Grand Prix",
+ "teams": [
+  {
+   "team": "alpine",
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.452,
+   "best_finish": 13,
+   "points": 0.0,
+   "race_minus_quali": -2.548
+  },
+  {
+   "team": "aston_martin",
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.9941,
+   "best_finish": 20,
+   "points": 0.0,
+   "race_minus_quali": -2.0059
+  },
+  {
+   "team": "audi",
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.2065,
+   "best_finish": 10,
+   "points": 1.0,
+   "race_minus_quali": -2.7935
+  },
+  {
+   "team": "cadillac",
+   "quali_gap": 5.0,
+   "race_pace_gap": 4.9022,
+   "best_finish": 18,
+   "points": 0.0,
+   "race_minus_quali": -0.0978
+  },
+  {
+   "team": "ferrari",
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.7564,
+   "best_finish": 6,
+   "points": 14.0,
+   "race_minus_quali": -4.2436
+  },
+  {
+   "team": "haas",
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.3427,
+   "best_finish": 11,
+   "points": 0.0,
+   "race_minus_quali": -2.6573
+  },
+  {
+   "team": "mclaren",
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.3931,
+   "best_finish": 3,
+   "points": 25.0,
+   "race_minus_quali": -4.6069
+  },
+  {
+   "team": "mercedes",
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.0,
+   "best_finish": 1,
+   "points": 43.0,
+   "race_minus_quali": -5.0
+  },
+  {
+   "team": "rb",
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.2577,
+   "best_finish": 9,
+   "points": 2.0,
+   "race_minus_quali": -2.7423
+  },
+  {
+   "team": "red_bull",
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.8859,
+   "best_finish": 4,
+   "points": 16.0,
+   "race_minus_quali": -4.1141
+  },
+  {
+   "team": "williams",
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.9974,
+   "best_finish": 15,
+   "points": 0.0,
+   "race_minus_quali": -2.0026
+  }
+ ],
+ "race_model": {
+  "fuel": -0.05511159056645454,
+  "deg": 0.0516905073513918,
+  "neutral_laps": 0,
+  "median_stops": 2.0
+ },
+ "drivers": [
+  {
+   "code": "ANT",
+   "constructor_id": "mercedes",
+   "start_pos": 2.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.0,
+   "n_clean": 35.0,
+   "n_traffic": 17,
+   "stops": 2,
+   "exp_pos": 4.1965,
+   "p_win": 0.2301,
+   "position": 1,
+   "status": "Finished"
+  },
+  {
+   "code": "RUS",
+   "constructor_id": "mercedes",
+   "start_pos": 1.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.9955,
+   "n_clean": 48.0,
+   "n_traffic": 4,
+   "stops": 2,
+   "exp_pos": 4.1068,
+   "p_win": 0.2728,
+   "position": 2,
+   "status": "Finished"
+  },
+  {
+   "code": "PIA",
+   "constructor_id": "mclaren",
+   "start_pos": 4.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.8152,
+   "n_clean": 49.0,
+   "n_traffic": 3,
+   "stops": 2,
+   "exp_pos": 6.9058,
+   "p_win": 0.0391,
+   "position": 3,
+   "status": "Finished"
+  },
+  {
+   "code": "VER",
+   "constructor_id": "red_bull",
+   "start_pos": 6.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.941,
+   "n_clean": 43.0,
+   "n_traffic": 9,
+   "stops": 2,
+   "exp_pos": 5.5422,
+   "p_win": 0.1263,
+   "position": 4,
+   "status": "Finished"
+  },
+  {
+   "code": "NOR",
+   "constructor_id": "mclaren",
+   "start_pos": 3.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.3931,
+   "n_clean": 28.0,
+   "n_traffic": 24,
+   "stops": 2,
+   "exp_pos": 5.188,
+   "p_win": 0.1441,
+   "position": 5,
+   "status": "Finished"
+  },
+  {
+   "code": "HAM",
+   "constructor_id": "ferrari",
+   "start_pos": 9.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 1.0791,
+   "n_clean": 37.0,
+   "n_traffic": 14,
+   "stops": 2,
+   "exp_pos": 8.0089,
+   "p_win": 0.0246,
+   "position": 6,
+   "status": "Finished"
+  },
+  {
+   "code": "LEC",
+   "constructor_id": "ferrari",
+   "start_pos": 7.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.7564,
+   "n_clean": 33.0,
+   "n_traffic": 18,
+   "stops": 2,
+   "exp_pos": 7.5941,
+   "p_win": 0.0394,
+   "position": 7,
+   "status": "Finished"
+  },
+  {
+   "code": "HAD",
+   "constructor_id": "red_bull",
+   "start_pos": 5.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 0.8859,
+   "n_clean": 39.0,
+   "n_traffic": 13,
+   "stops": 2,
+   "exp_pos": 6.5428,
+   "p_win": 0.0924,
+   "position": 8,
+   "status": "Finished"
+  },
+  {
+   "code": "LAW",
+   "constructor_id": "rb",
+   "start_pos": 10.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.2577,
+   "n_clean": 37.0,
+   "n_traffic": 13,
+   "stops": 2,
+   "exp_pos": 10.6926,
+   "p_win": 0.0063,
+   "position": 9,
+   "status": "Lapped"
+  },
+  {
+   "code": "BOR",
+   "constructor_id": "audi",
+   "start_pos": 13.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.253,
+   "n_clean": 39.0,
+   "n_traffic": 11,
+   "stops": 2,
+   "exp_pos": 13.2796,
+   "p_win": 0.0021,
+   "position": 10,
+   "status": "Lapped"
+  },
+  {
+   "code": "BEA",
+   "constructor_id": "haas",
+   "start_pos": 11.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.3427,
+   "n_clean": 24.0,
+   "n_traffic": 26,
+   "stops": 2,
+   "exp_pos": 14.9684,
+   "p_win": 0.0001,
+   "position": 11,
+   "status": "Lapped"
+  },
+  {
+   "code": "HUL",
+   "constructor_id": "audi",
+   "start_pos": 16.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.2065,
+   "n_clean": 35.0,
+   "n_traffic": 16,
+   "stops": 2,
+   "exp_pos": 11.1638,
+   "p_win": 0.0132,
+   "position": 12,
+   "status": "Lapped"
+  },
+  {
+   "code": "COL",
+   "constructor_id": "alpine",
+   "start_pos": 14.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.5336,
+   "n_clean": 45.0,
+   "n_traffic": 5,
+   "stops": 2,
+   "exp_pos": 13.3115,
+   "p_win": 0.0017,
+   "position": 13,
+   "status": "Lapped"
+  },
+  {
+   "code": "GAS",
+   "constructor_id": "alpine",
+   "start_pos": 12.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.452,
+   "n_clean": 38.0,
+   "n_traffic": 12,
+   "stops": 2,
+   "exp_pos": 12.2614,
+   "p_win": 0.0028,
+   "position": 14,
+   "status": "Lapped"
+  },
+  {
+   "code": "SAI",
+   "constructor_id": "williams",
+   "start_pos": 17.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.9974,
+   "n_clean": 43.0,
+   "n_traffic": 8,
+   "stops": 2,
+   "exp_pos": 16.4186,
+   "p_win": 0.0,
+   "position": 15,
+   "status": "Lapped"
+  },
+  {
+   "code": "CAM",
+   "constructor_id": "haas",
+   "start_pos": 15.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 3.0541,
+   "n_clean": 32.0,
+   "n_traffic": 18,
+   "stops": 2,
+   "exp_pos": 16.7908,
+   "p_win": 0.0,
+   "position": 16,
+   "status": "Lapped"
+  },
+  {
+   "code": "ALB",
+   "constructor_id": "williams",
+   "start_pos": 18.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 3.299,
+   "n_clean": 37.0,
+   "n_traffic": 12,
+   "stops": 2,
+   "exp_pos": 16.609,
+   "p_win": 0.0,
+   "position": 17,
+   "status": "Lapped"
+  },
+  {
+   "code": "PER",
+   "constructor_id": "cadillac",
+   "start_pos": 22.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 4.9022,
+   "n_clean": 43.0,
+   "n_traffic": 6,
+   "stops": 2,
+   "exp_pos": 17.7532,
+   "p_win": 0.0,
+   "position": 18,
+   "status": "Lapped"
+  },
+  {
+   "code": "BOT",
+   "constructor_id": "cadillac",
+   "start_pos": 21.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 5.2535,
+   "n_clean": 42.0,
+   "n_traffic": 4,
+   "stops": 2,
+   "exp_pos": 18.7308,
+   "p_win": 0.0,
+   "position": 19,
+   "status": "Lapped"
+  },
+  {
+   "code": "ALO",
+   "constructor_id": "aston_martin",
+   "start_pos": 19.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 2.9941,
+   "n_clean": 12.0,
+   "n_traffic": 18,
+   "stops": 1,
+   "exp_pos": 15.6764,
+   "p_win": 0.0,
+   "position": 20,
+   "status": "Retired"
+  },
+  {
+   "code": "STR",
+   "constructor_id": "aston_martin",
+   "start_pos": 20.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": 4.6415,
+   "n_clean": 14.0,
+   "n_traffic": 6,
+   "stops": 2,
+   "exp_pos": 16.4736,
+   "p_win": 0.0001,
+   "position": 21,
+   "status": "Retired"
+  },
+  {
+   "code": "LIN",
+   "constructor_id": "rb",
+   "start_pos": 8.0,
+   "quali_gap": 5.0,
+   "race_pace_gap": NaN,
+   "n_clean": 0.0,
+   "n_traffic": 9,
+   "stops": 0,
+   "exp_pos": 10.785,
+   "p_win": 0.0049,
+   "position": 22,
+   "status": "Retired"
+  }
+ ],
+ "over": [
+  {
+   "code": "BEA",
+   "expected": 15.0,
+   "finish": 11
+  },
+  {
+   "code": "PIA",
+   "expected": 6.9,
+   "finish": 3
+  },
+  {
+   "code": "BOR",
+   "expected": 13.3,
+   "finish": 10
+  }
+ ],
+ "under": [
+  {
+   "code": "LIN",
+   "expected": 10.8,
+   "finish": 22
+  },
+  {
+   "code": "STR",
+   "expected": 16.5,
+   "finish": 21
+  },
+  {
+   "code": "ALO",
+   "expected": 15.7,
+   "finish": 20
+  }
+ ],
+ "forecast": {
+  "model_version": "v3",
+  "logged_at": "2026-11-29T03:05:28+00:00",
+  "race_utc": "2026-11-29T16:00:00+00:00",
+  "late": false,
+  "top": [
+   {
+    "code": "RUS",
+    "p_win": 0.2728
+   },
+   {
+    "code": "ANT",
+    "p_win": 0.2301
+   },
+   {
+    "code": "NOR",
+    "p_win": 0.1441
+   },
+   {
+    "code": "VER",
+    "p_win": 0.1263
+   },
+   {
+    "code": "HAD",
+    "p_win": 0.09235
+   }
+  ],
+  "winner": "ANT",
+  "winner_p": 0.2301
+ },
+ "scores": {
+  "winner_logloss": {
+   "model": 1.4697411569824679,
+   "grid": 1.5573569062138461,
+   "pole": 3.8069140304583517,
+   "uniform": 3.0910424533583156
+  },
+  "podium_brier": {
+   "model": 0.06684030704545454,
+   "grid": 0.039569564730825915,
+   "pole": 0.039569564730825915,
+   "uniform": 0.1177685950413223
+  },
+  "top10_brier": {
+   "model": 0.07529065386363637,
+   "grid": 0.10147094173833317,
+   "pole": 0.10147094173833317,
+   "uniform": 0.2479338842975206
+  },
+  "spearman": {
+   "model": 0.8475437605872389,
+   "grid": 0.839638622247318,
+   "pole": 0.839638622247318,
+   "uniform": -0.07735742518351214
+  },
+  "mae_pos": {
+   "model": 2.273081818181818,
+   "grid": 2.272727272727273,
+   "pole": 2.272727272727273,
+   "uniform": 5.5
+  }
+ },
+ "misses": [
+  {
+   "code": "LIN",
+   "expected": 10.8,
+   "finish": 22,
+   "hypotheses": [
+    "did not finish (status: Retired)",
+    "hypothesis: different strategy (0 stops vs field median 2)"
+   ]
+  },
+  {
+   "code": "STR",
+   "expected": 16.5,
+   "finish": 21,
+   "hypotheses": [
+    "did not finish (status: Retired)"
+   ]
+  },
+  {
+   "code": "ALO",
+   "expected": 15.7,
+   "finish": 20,
+   "hypotheses": [
+    "did not finish (status: Retired)",
+    "hypothesis: different strategy (1 stops vs field median 2)"
+   ]
+  },
+  {
+   "code": "BEA",
+   "expected": 15.0,
+   "finish": 11,
+   "hypotheses": [
+    "no clear evidence in available data (hypothesis: race incident or strategy)"
+   ]
+  },
+  {
+   "code": "PIA",
+   "expected": 6.9,
+   "finish": 3,
+   "hypotheses": [
+    "no clear evidence in available data (hypothesis: race incident or strategy)"
+   ]
+  }
+ ],
+ "takeaways": [
+  "Grid penalties changed the start order; the model uses qualifying position (penalties not yet a feature).",
+  "alpine: race pace better than one-lap pace by 2.55% (supports a race-vs-quali pace feature).",
+  "aston_martin: race pace better than one-lap pace by 2.01% (supports a race-vs-quali pace feature).",
+  "audi: race pace better than one-lap pace by 2.79% (supports a race-vs-quali pace feature).",
+  "ferrari: race pace better than one-lap pace by 4.24% (supports a race-vs-quali pace feature).",
+  "haas: race pace better than one-lap pace by 2.66% (supports a race-vs-quali pace feature).",
+  "mclaren: race pace better than one-lap pace by 4.61% (supports a race-vs-quali pace feature).",
+  "mercedes: race pace better than one-lap pace by 5.00% (supports a race-vs-quali pace feature).",
+  "rb: race pace better than one-lap pace by 2.74% (supports a race-vs-quali pace feature).",
+  "red_bull: race pace better than one-lap pace by 4.11% (supports a race-vs-quali pace feature).",
+  "williams: race pace better than one-lap pace by 2.00% (supports a race-vs-quali pace feature).",
+  "Inferred stint classes (unsupervised, not observed compounds): {'fast-like': 25, 'durable-like': 21, 'medium-like': 16}."
+ ]
+}

@@ -4,41 +4,41 @@
   "k": 5,
   "silhouette": 0.162,
   "explained": [
-   0.356,
+   0.359,
    0.161
   ],
   "loadings": {
    "pc1": {
-    "share_straight": 0.408,
-    "share_fast": 0.07,
-    "share_medium": -0.01,
-    "share_slow": -0.342,
-    "avg_speed_kmh": 0.438,
-    "top_speed_kmh": 0.28,
-    "full_throttle_pct": 0.419,
-    "braking_pct": -0.291,
-    "gear_changes_per_km": -0.356,
-    "race_deg": -0.059,
-    "race_track_temp": -0.112,
-    "sc_rate": 0.042,
-    "overtakes_per_lap": 0.157,
-    "pit_loss_s": 0.112
+    "share_straight": 0.405,
+    "share_fast": 0.067,
+    "share_medium": -0.008,
+    "share_slow": -0.34,
+    "avg_speed_kmh": 0.436,
+    "top_speed_kmh": 0.279,
+    "full_throttle_pct": 0.417,
+    "braking_pct": -0.288,
+    "gear_changes_per_km": -0.355,
+    "race_deg": -0.049,
+    "race_track_temp": -0.117,
+    "sc_rate": 0.044,
+    "overtakes_per_lap": 0.185,
+    "pit_loss_s": 0.116
    },
    "pc2": {
-    "share_straight": -0.009,
-    "share_fast": 0.379,
-    "share_medium": 0.379,
-    "share_slow": -0.344,
-    "avg_speed_kmh": 0.077,
-    "top_speed_kmh": 0.024,
-    "full_throttle_pct": -0.002,
-    "braking_pct": 0.123,
-    "gear_changes_per_km": -0.048,
+    "share_straight": 0.006,
+    "share_fast": 0.38,
+    "share_medium": 0.346,
+    "share_slow": -0.334,
+    "avg_speed_kmh": 0.085,
+    "top_speed_kmh": 0.038,
+    "full_throttle_pct": 0.007,
+    "braking_pct": 0.098,
+    "gear_changes_per_km": -0.046,
     "race_deg": 0.062,
-    "race_track_temp": 0.45,
-    "sc_rate": -0.396,
-    "overtakes_per_lap": -0.381,
-    "pit_loss_s": -0.249
+    "race_track_temp": 0.462,
+    "sc_rate": -0.402,
+    "overtakes_per_lap": -0.387,
+    "pit_loss_s": -0.272
    }
   }
  },
@@ -50,21 +50,21 @@
     "metric": "per_lap",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 1.1056910696494704,
-    "raw_factor": 1.1657326511456048,
-    "lo": 1.0027901788923965,
-    "hi": 1.341696184513996,
-    "circuits": 19
+    "factor": 1.1051951249601588,
+    "raw_factor": 1.1618724149343356,
+    "lo": 1.0131357744961156,
+    "hi": 1.3377575168478453,
+    "circuits": 20
    },
    "pit_loss_s": {
     "metric": "pit_loss_s",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 1.062364946192941,
-    "raw_factor": 1.0967357806513567,
-    "lo": 1.0264515550736377,
-    "hi": 1.1813829699141674,
-    "circuits": 19
+    "factor": 1.0587718515874303,
+    "raw_factor": 1.0894406601677478,
+    "lo": 1.0235766909108226,
+    "hi": 1.168331364210283,
+    "circuits": 20
    },
    "sc_rate": {
     "metric": "sc_rate",
@@ -90,11 +90,11 @@
     "metric": "race_deg",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9509132403298048,
-    "raw_factor": 0.9173334871507924,
-    "lo": 0.7196867469431604,
-    "hi": 1.1598733756007038,
-    "circuits": 14
+    "factor": 0.9874604668400785,
+    "raw_factor": 0.9791882557848027,
+    "lo": 0.7618587875789428,
+    "hi": 1.255708882590679,
+    "circuits": 15
    },
    "race_deg_soft": {
     "metric": "race_deg_soft",
@@ -110,62 +110,62 @@
     "metric": "race_deg_medium",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9044090539621393,
-    "raw_factor": 0.8417768420591073,
-    "lo": 0.6553726179337644,
-    "hi": 1.0874495909653645,
-    "circuits": 14
+    "factor": 0.9569035345242349,
+    "raw_factor": 0.9292094072243063,
+    "lo": 0.6967631799289871,
+    "hi": 1.2455295409775302,
+    "circuits": 15
    },
    "race_deg_hard": {
     "metric": "race_deg_hard",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9367043141428942,
-    "raw_factor": 0.87741497213391,
-    "lo": 0.6416082168309929,
-    "hi": 1.1874397221734188,
-    "circuits": 10
+    "factor": 0.9645958956301568,
+    "raw_factor": 0.9334992296582967,
+    "lo": 0.6921425828938401,
+    "hi": 1.2480222825968137,
+    "circuits": 11
    }
   },
   "profile_model": {
    "coef_per_sd": {
     "share_straight": 0.021,
-    "share_slow": 0.026,
-    "share_medium": -0.035,
-    "share_fast": -0.098,
-    "top_speed_kmh": 0.196,
-    "braking_pct": -0.055
+    "share_slow": 0.028,
+    "share_medium": -0.038,
+    "share_fast": -0.097,
+    "top_speed_kmh": 0.197,
+    "braking_pct": -0.053
    },
    "era_terms": {
     "2022": 1.096,
-    "2026": 1.404
+    "2026": 1.393
    }
   },
   "validation": {
    "model": {
-    "mae_per_lap": 0.248,
-    "n": 19
+    "mae_per_lap": 0.236,
+    "n": 20
    },
    "last_visit": {
-    "mae_per_lap": 0.367,
-    "n": 19
+    "mae_per_lap": 0.359,
+    "n": 20
    },
    "previous_era_only": {
-    "mae_per_lap": 0.253,
-    "n": 19
+    "mae_per_lap": 0.242,
+    "n": 20
    },
    "model_all_races": {
-    "mae_per_lap": 0.241,
-    "n": 21
+    "mae_per_lap": 0.23,
+    "n": 22
    }
   }
  },
  "strategy": {
-  "n": 46,
-  "exact_model": 0.587,
-  "mae_model": 0.533,
-  "exact_last_visit": 0.457,
-  "mae_last_visit": 0.609
+  "n": 47,
+  "exact_model": 0.574,
+  "mae_model": 0.543,
+  "exact_last_visit": 0.468,
+  "mae_last_visit": 0.596
  },
  "dna_projection": {
   "proj_gap": {
@@ -215,25 +215,25 @@
  },
  "race_pace_model": {
   "gbm": {
-   "mae_pct": 0.456,
-   "spearman": 0.81
+   "mae_pct": 0.454,
+   "spearman": 0.812
   },
   "quali_gap_baseline": {
-   "mae_pct": 0.495,
-   "spearman": 0.792
+   "mae_pct": 0.493,
+   "spearman": 0.795
   },
-  "races": 68,
+  "races": 69,
   "shap_mean_abs": {
-   "fp_longrun_gap": 0.05890751591367106,
-   "is_sprint": 0.017195525481433625,
-   "quali_gap_pct": 0.2993211553758943,
-   "race_track_temp": 0.0482095301380937,
-   "share_fast": 0.04065113523705739,
-   "share_slow": 0.05277663296193439,
-   "share_straight": 0.043460986031651425,
-   "team_deg_prior": 0.035925680448758573,
-   "team_racepace_prior": 0.41711575455693917,
-   "team_rmq_prior": 0.01838223808543494
+   "fp_longrun_gap": 0.05767763856015065,
+   "is_sprint": 0.014240502173912538,
+   "quali_gap_pct": 0.3038042580105049,
+   "race_track_temp": 0.03989365602151804,
+   "share_fast": 0.043592559628967534,
+   "share_slow": 0.053004290623435965,
+   "share_straight": 0.04175223579878677,
+   "team_deg_prior": 0.033738544819051426,
+   "team_racepace_prior": 0.42068915643079485,
+   "team_rmq_prior": 0.01714225684326288
   }
  }
 }
