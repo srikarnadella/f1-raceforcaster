@@ -1740,3 +1740,33 @@ season,round,circuit_id,race_name,format,driver_id,code,constructor_id,team_name
 2026,22,losail,Qatar Grand Prix,conventional,rafael_camara,CAM,haas,Haas F1 Team,#9C9FA2,5,MEDIUM,91.649,90.275,4.0502,FP2
 2026,22,losail,Qatar Grand Prix,conventional,russell,RUS,mercedes,Mercedes,#00D7B6,8,MEDIUM,88.287,87.097,0.3869,FP2
 2026,22,losail,Qatar Grand Prix,conventional,sainz,SAI,williams,Williams,#1868DB,11,MEDIUM,91.11,90.252,4.0232,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,arvid_lindblad,LIN,rb,Racing Bulls,#6C98FF,8,SOFT,91.17,90.757,2.093,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bearman,BEA,haas,Haas F1 Team,#9C9FA2,5,SOFT,92.625,92.031,3.5263,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bortoleto,BOR,audi,Audi,#F50537,5,HARD,91.163,92.985,4.5995,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,colapinto,COL,alpine,Alpine,#00A1E8,5,MEDIUM,91.873,90.129,1.3871,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,cra,CRA,aston_martin,Aston Martin,#229971,5,MEDIUM,91.223,90.116,1.3725,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,gasly,GAS,alpine,Alpine,#00A1E8,8,SOFT,91.316,90.992,2.3574,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hulkenberg,HUL,audi,Audi,#F50537,5,MEDIUM,91.906,89.893,1.1214,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,norris,NOR,mclaren,McLaren,#F47600,6,MEDIUM,91.037,89.308,0.46309,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,perez,PER,cadillac,Cadillac,#909090,7,MEDIUM,92.762,91.606,3.0481,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,piastri,PIA,mclaren,McLaren,#F47600,6,MEDIUM,90.606,88.896,0,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,sainz,SAI,williams,Williams,#1868DB,9,MEDIUM,90.031,89.079,0.20557,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,ves,VES,mercedes,Mercedes,#00D7B6,5,HARD,88.885,90.632,1.9534,FP1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,albon,ALB,williams,Williams,#1868DB,6,SOFT,91.531,91.084,4.4864,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,alonso,ALO,aston_martin,Aston Martin,#229971,8,SOFT,91.888,91.776,5.2801,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,antonelli,ANT,mercedes,Mercedes,#00D7B6,5,MEDIUM,90.469,88.721,1.7753,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bortoleto,BOR,audi,Audi,#F50537,7,MEDIUM,90.832,89.774,2.984,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bottas,BOT,cadillac,Cadillac,#909090,12,SOFT,92.355,91.773,5.2763,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,colapinto,COL,alpine,Alpine,#00A1E8,8,SOFT,90.552,89.957,3.1936,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,gasly,GAS,alpine,Alpine,#00A1E8,10,HARD,90.835,87.725,0.63265,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hadjar,HAD,red_bull,Red Bull Racing,#4781D7,6,MEDIUM,90.406,89.287,2.4243,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hamilton,HAM,ferrari,Ferrari,#ED1131,9,SOFT,90.773,90.252,3.5316,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hulkenberg,HUL,audi,Audi,#F50537,7,SOFT,90.485,90.291,3.5766,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,lawson,LAW,rb,Racing Bulls,#6C98FF,6,SOFT,90.709,90.436,3.7428,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,max_verstappen,VER,red_bull,Red Bull Racing,#4781D7,9,SOFT,89.436,89.25,2.3822,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,norris,NOR,mclaren,McLaren,#F47600,13,SOFT,89.759,89.443,2.6033,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,perez,PER,cadillac,Cadillac,#909090,13,SOFT,92.104,91.769,5.272,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,piastri,PIA,mclaren,McLaren,#F47600,7,HARD,89.6,87.173,0,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,rafael_camara,CAM,haas,Haas F1 Team,#9C9FA2,11,SOFT,91.893,91.307,4.742,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,russell,RUS,mercedes,Mercedes,#00D7B6,8,SOFT,89.974,89.754,2.9603,FP2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,sainz,SAI,williams,Williams,#1868DB,8,SOFT,90.819,90.662,4.0018,FP2

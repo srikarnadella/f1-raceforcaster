@@ -1,5 +1,5 @@
 {
- "weekends": 92,
+ "weekends": 93,
  "circuits": {
   "k": 5,
   "silhouette": 0.162,
@@ -11,7 +11,7 @@
    "pc1": {
     "share_straight": 0.405,
     "share_fast": 0.067,
-    "share_medium": -0.008,
+    "share_medium": -0.007,
     "share_slow": -0.34,
     "avg_speed_kmh": 0.436,
     "top_speed_kmh": 0.279,
@@ -19,26 +19,26 @@
     "braking_pct": -0.288,
     "gear_changes_per_km": -0.355,
     "race_deg": -0.049,
-    "race_track_temp": -0.117,
-    "sc_rate": 0.044,
+    "race_track_temp": -0.116,
+    "sc_rate": 0.042,
     "overtakes_per_lap": 0.185,
     "pit_loss_s": 0.116
    },
    "pc2": {
     "share_straight": 0.006,
-    "share_fast": 0.38,
-    "share_medium": 0.346,
+    "share_fast": 0.381,
+    "share_medium": 0.347,
     "share_slow": -0.334,
-    "avg_speed_kmh": 0.085,
-    "top_speed_kmh": 0.038,
+    "avg_speed_kmh": 0.084,
+    "top_speed_kmh": 0.037,
     "full_throttle_pct": 0.007,
     "braking_pct": 0.098,
     "gear_changes_per_km": -0.046,
-    "race_deg": 0.062,
+    "race_deg": 0.061,
     "race_track_temp": 0.462,
-    "sc_rate": -0.402,
-    "overtakes_per_lap": -0.387,
-    "pit_loss_s": -0.272
+    "sc_rate": -0.398,
+    "overtakes_per_lap": -0.389,
+    "pit_loss_s": -0.274
    }
   }
  },

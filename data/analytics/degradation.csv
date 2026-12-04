@@ -2963,3 +2963,17 @@ season,round,circuit_id,race_name,format,session,constructor_id,team_name,team_c
 2026,22,losail,Qatar Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,MEDIUM,0.0975,18,True
 2026,22,losail,Qatar Grand Prix,conventional,R,williams,Williams,#1868DB,HARD,0.0262,77,True
 2026,22,losail,Qatar Grand Prix,conventional,R,williams,Williams,#1868DB,MEDIUM,0.0052,22,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,alpine,Alpine,#00A1E8,SOFT,0.1201,8,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,mclaren,McLaren,#F47600,MEDIUM,0.1204,12,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,rb,Racing Bulls,#6C98FF,SOFT,0.0601,8,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,williams,Williams,#1868DB,MEDIUM,0.1379,9,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,alpine,Alpine,#00A1E8,HARD,0.2111,10,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,alpine,Alpine,#00A1E8,SOFT,0.0582,8,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,aston_martin,Aston Martin,#229971,SOFT,0.2487,8,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,cadillac,Cadillac,#909090,SOFT,0.1006,25,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,ferrari,Ferrari,#ED1131,SOFT,0.0982,9,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,haas,Haas F1 Team,#9C9FA2,SOFT,0.0813,11,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,mclaren,McLaren,#F47600,SOFT,-0.0067,13,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,mercedes,Mercedes,#00D7B6,SOFT,0.0542,8,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,red_bull,Red Bull Racing,#4781D7,SOFT,0.0514,9,False
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,williams,Williams,#1868DB,SOFT,0.1017,14,False

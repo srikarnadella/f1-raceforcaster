@@ -1740,3 +1740,11 @@ season,round,circuit_id,race_name,format,session,category,laps
 2026,22,losail,Qatar Grand Prix,conventional,R,invalid,97
 2026,22,losail,Qatar Grand Prix,conventional,R,lap1,22
 2026,22,losail,Qatar Grand Prix,conventional,R,traffic,263
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,cool,169
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,invalid,206
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,long,74
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP1,push,84
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,cool,158
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,invalid,236
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,long,153
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,push,88
