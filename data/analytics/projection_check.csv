@@ -630,3 +630,14 @@ season,round,circuit_id,constructor_id,team_name,team_colour,actual,proj_gap,ble
 2026,22,losail,rb,Racing Bulls,#6C98FF,1.637,0.9162,0.9844,1.053,0.8254
 2026,22,losail,red_bull,Red Bull Racing,#4781D7,0.7295,0.5584,0.441,0.3235,0.2748
 2026,22,losail,williams,Williams,#1868DB,3.274,2.674,2.585,2.496,1.805
+2026,23,yas_marina,alpine,Alpine,#00A1E8,1.445,1.606,1.768,1.93,2.293
+2026,23,yas_marina,aston_martin,Aston Martin,#229971,3.046,3.624,3.514,3.403,3.691
+2026,23,yas_marina,audi,Audi,#F50537,1.477,1.651,1.654,1.658,2.398
+2026,23,yas_marina,cadillac,Cadillac,#909090,3.448,3.797,4.036,4.276,4.49
+2026,23,yas_marina,ferrari,Ferrari,#ED1131,0.3204,0.8813,0.7542,0.6272,1.542
+2026,23,yas_marina,haas,Haas F1 Team,#9C9FA2,1.896,1.923,2.028,2.133,2.047
+2026,23,yas_marina,mclaren,McLaren,#F47600,0.3168,0.4659,0.4452,0.4246,0.5876
+2026,23,yas_marina,mercedes,Mercedes,#00D7B6,0.1394,0,0,0,0
+2026,23,yas_marina,rb,Racing Bulls,#6C98FF,0.9017,0.8371,0.9805,1.124,1.637
+2026,23,yas_marina,red_bull,Red Bull Racing,#4781D7,0,0.3424,0.3583,0.3742,0.7295
+2026,23,yas_marina,williams,Williams,#1868DB,2.198,2.271,2.429,2.588,3.274

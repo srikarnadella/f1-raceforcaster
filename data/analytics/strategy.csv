@@ -59,12 +59,12 @@ stops,plan,pace_time_s,time_s,delta_s,pace_only_delta_s,circuit_id,race_name
 2,S8 → H24 → H25,104.9,114.1,21.12,16.54,losail,Qatar Grand Prix
 2,M16 → M16 → H25,108,117.2,24.23,19.64,losail,Qatar Grand Prix
 1,S18 → M39,114.5,119,26.09,26.09,losail,Qatar Grand Prix
-1,S15 → H42,61.47,65.37,0,0,madring,Spanish Grand Prix
-1,M16 → H41,62.71,66.61,1.237,1.237,madring,Spanish Grand Prix
-2,S9 → H24 → H24,73.08,80.87,15.5,11.61,madring,Spanish Grand Prix
-2,M8 → H24 → H25,74.23,82.02,16.65,12.75,madring,Spanish Grand Prix
-2,S12 → S12 → H33,80.57,88.36,22.99,19.1,madring,Spanish Grand Prix
-1,S27 → M30,90.34,94.24,28.87,28.87,madring,Spanish Grand Prix
+1,S15 → H42,61.47,65.46,0,0,madring,Spanish Grand Prix
+1,M16 → H41,62.71,66.7,1.237,1.237,madring,Spanish Grand Prix
+2,S9 → H24 → H24,73.08,81.06,15.6,11.61,madring,Spanish Grand Prix
+2,M8 → H24 → H25,74.23,82.21,16.74,12.75,madring,Spanish Grand Prix
+2,S12 → S12 → H33,80.57,88.55,23.09,19.1,madring,Spanish Grand Prix
+1,S27 → M30,90.34,94.33,28.87,28.87,madring,Spanish Grand Prix
 1,S35 → M27,79.39,84.75,0,0,marina_bay,Singapore Grand Prix
 1,S37 → H25,84.91,90.28,5.524,5.524,marina_bay,Singapore Grand Prix
 1,M33 → H29,93.51,98.88,14.12,14.12,marina_bay,Singapore Grand Prix
@@ -101,12 +101,12 @@ stops,plan,pace_time_s,time_s,delta_s,pace_only_delta_s,circuit_id,race_name
 1,M35 → H36,123.9,128.3,3.561,6.399,rodriguez,Mexico City Grand Prix
 1,S29 → H42,129.3,133.7,8.949,11.79,rodriguez,Mexico City Grand Prix
 2,M25 → M25 → H21,125.5,134.4,9.633,8.015,rodriguez,Mexico City Grand Prix
-1,S26 → M29,89.06,89.85,0,0,sepang,Bahrain Grand Prix in Malaysia
+1,S26 → M29,89.06,89.84,0,0,sepang,Bahrain Grand Prix in Malaysia
 1,S26 → H29,94.33,95.12,5.274,5.274,sepang,Bahrain Grand Prix in Malaysia
 1,M28 → H27,96.27,97.06,7.215,7.215,sepang,Bahrain Grand Prix in Malaysia
-2,S18 → S18 → M19,97.4,98.98,9.128,8.338,sepang,Bahrain Grand Prix in Malaysia
-2,S18 → M18 → M19,100.3,101.9,12.03,11.24,sepang,Bahrain Grand Prix in Malaysia
-2,S19 → S19 → H17,101.7,103.3,13.48,12.69,sepang,Bahrain Grand Prix in Malaysia
+2,S18 → S18 → M19,97.4,98.96,9.121,8.338,sepang,Bahrain Grand Prix in Malaysia
+2,S18 → M18 → M19,100.3,101.9,12.02,11.24,sepang,Bahrain Grand Prix in Malaysia
+2,S19 → S19 → H17,101.7,103.3,13.47,12.69,sepang,Bahrain Grand Prix in Malaysia
 1,S21 → H35,106.9,106.9,0,0,shanghai,Chinese Grand Prix
 1,M20 → H36,110.6,110.6,3.679,3.679,shanghai,Chinese Grand Prix
 2,S14 → H21 → H21,117.4,117.4,10.42,10.42,shanghai,Chinese Grand Prix
