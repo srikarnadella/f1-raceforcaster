@@ -1748,3 +1748,7 @@ season,round,circuit_id,race_name,format,session,category,laps
 2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,invalid,236
 2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,long,153
 2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,push,88
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP3,cool,135
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP3,invalid,174
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP3,long,5
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP3,push,82
