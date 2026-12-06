@@ -10,7 +10,7 @@
   "loadings": {
    "pc1": {
     "share_straight": 0.405,
-    "share_fast": 0.076,
+    "share_fast": 0.077,
     "share_medium": -0.007,
     "share_slow": -0.34,
     "avg_speed_kmh": 0.437,
@@ -20,25 +20,25 @@
     "gear_changes_per_km": -0.355,
     "race_deg": -0.055,
     "race_track_temp": -0.113,
-    "sc_rate": 0.051,
-    "overtakes_per_lap": 0.18,
+    "sc_rate": 0.052,
+    "overtakes_per_lap": 0.179,
     "pit_loss_s": 0.117
    },
    "pc2": {
-    "share_straight": 0.004,
-    "share_fast": 0.386,
-    "share_medium": 0.344,
+    "share_straight": 0.006,
+    "share_fast": 0.382,
+    "share_medium": 0.343,
     "share_slow": -0.333,
     "avg_speed_kmh": 0.083,
-    "top_speed_kmh": 0.038,
-    "full_throttle_pct": 0.004,
-    "braking_pct": 0.098,
-    "gear_changes_per_km": -0.047,
-    "race_deg": 0.056,
-    "race_track_temp": 0.464,
-    "sc_rate": -0.391,
-    "overtakes_per_lap": -0.393,
-    "pit_loss_s": -0.276
+    "top_speed_kmh": 0.036,
+    "full_throttle_pct": 0.005,
+    "braking_pct": 0.096,
+    "gear_changes_per_km": -0.046,
+    "race_deg": 0.058,
+    "race_track_temp": 0.462,
+    "sc_rate": -0.395,
+    "overtakes_per_lap": -0.395,
+    "pit_loss_s": -0.277
    }
   }
  },
@@ -50,21 +50,21 @@
     "metric": "per_lap",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 1.1051951249601588,
-    "raw_factor": 1.1618724149343354,
-    "lo": 1.0131357744961156,
-    "hi": 1.3377575168478453,
-    "circuits": 20
+    "factor": 1.087137718100899,
+    "raw_factor": 1.1312612926244356,
+    "lo": 0.982117658416011,
+    "hi": 1.3003649373210124,
+    "circuits": 21
    },
    "pit_loss_s": {
     "metric": "pit_loss_s",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 1.0587718515874303,
-    "raw_factor": 1.0894406601677478,
-    "lo": 1.0235766909108226,
-    "hi": 1.168331364210283,
-    "circuits": 20
+    "factor": 1.056862670987981,
+    "raw_factor": 1.0850655308258836,
+    "lo": 1.0258592310791208,
+    "hi": 1.1616341717580945,
+    "circuits": 21
    },
    "sc_rate": {
     "metric": "sc_rate",
@@ -90,82 +90,82 @@
     "metric": "race_deg",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9874604668400785,
-    "raw_factor": 0.9791882557848027,
-    "lo": 0.7618587875789428,
-    "hi": 1.255708882590679,
-    "circuits": 15
+    "factor": 0.9877317503889538,
+    "raw_factor": 0.9801406429215455,
+    "lo": 0.7767568400741199,
+    "hi": 1.238423033130284,
+    "circuits": 16
    },
    "race_deg_soft": {
     "metric": "race_deg_soft",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.821564550225079,
-    "raw_factor": 0.6871368337335303,
-    "lo": 0.43393396650872457,
-    "hi": 1.0893400412197627,
-    "circuits": 11
+    "factor": 0.7924523644891721,
+    "raw_factor": 0.6528059992250297,
+    "lo": 0.4133896326823106,
+    "hi": 0.997627512423088,
+    "circuits": 12
    },
    "race_deg_medium": {
     "metric": "race_deg_medium",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9569035345242348,
-    "raw_factor": 0.9292094072243063,
-    "lo": 0.6967631799289871,
-    "hi": 1.2455295409775302,
-    "circuits": 15
+    "factor": 0.9519420181872095,
+    "raw_factor": 0.9230857724667116,
+    "lo": 0.7083187737622254,
+    "hi": 1.2168937470166818,
+    "circuits": 16
    },
    "race_deg_hard": {
     "metric": "race_deg_hard",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9645958956301568,
-    "raw_factor": 0.9334992296582967,
-    "lo": 0.6921425828938401,
-    "hi": 1.2480222825968137,
-    "circuits": 11
+    "factor": 0.984649576384811,
+    "raw_factor": 0.9720377102452643,
+    "lo": 0.7202145656821671,
+    "hi": 1.2735812812493643,
+    "circuits": 12
    }
   },
   "profile_model": {
    "coef_per_sd": {
     "share_straight": 0.018,
     "share_slow": 0.028,
-    "share_medium": -0.031,
-    "share_fast": -0.104,
-    "top_speed_kmh": 0.191,
-    "braking_pct": -0.066
+    "share_medium": -0.033,
+    "share_fast": -0.101,
+    "top_speed_kmh": 0.192,
+    "braking_pct": -0.062
    },
    "era_terms": {
     "2022": 1.095,
-    "2026": 1.388
+    "2026": 1.372
    }
   },
   "validation": {
    "model": {
-    "mae_per_lap": 0.236,
-    "n": 20
+    "mae_per_lap": 0.242,
+    "n": 21
    },
    "last_visit": {
-    "mae_per_lap": 0.359,
-    "n": 20
+    "mae_per_lap": 0.363,
+    "n": 21
    },
    "previous_era_only": {
-    "mae_per_lap": 0.242,
-    "n": 20
+    "mae_per_lap": 0.244,
+    "n": 21
    },
    "model_all_races": {
-    "mae_per_lap": 0.23,
-    "n": 22
+    "mae_per_lap": 0.236,
+    "n": 23
    }
   }
  },
  "strategy": {
-  "n": 47,
-  "exact_model": 0.574,
-  "mae_model": 0.543,
-  "exact_last_visit": 0.468,
-  "mae_last_visit": 0.596
+  "n": 48,
+  "exact_model": 0.562,
+  "mae_model": 0.552,
+  "exact_last_visit": 0.458,
+  "mae_last_visit": 0.604
  },
  "dna_projection": {
   "proj_gap": {
@@ -191,23 +191,23 @@
  },
  "affinity": {
   "holdout": {
-   "factor_model": 0.1668,
-   "usual_level (0)": 0.1525,
+   "factor_model": 0.1698,
+   "usual_level (0)": 0.152,
    "cells": 1158,
    "rank": 2
   },
   "temporal": {
    "same circuit": {
-    "mae_model": 0.4637,
-    "mae_usual_level": 0.4616,
-    "correlation": 0.061,
-    "visits": 3647
+    "mae_model": 0.4628,
+    "mae_usual_level": 0.4606,
+    "correlation": 0.06,
+    "visits": 3667
    },
    "same circuit type": {
-    "mae_model": 0.4626,
-    "mae_usual_level": 0.4658,
+    "mae_model": 0.461,
+    "mae_usual_level": 0.4645,
     "correlation": 0.112,
-    "visits": 4332
+    "visits": 4355
    }
   },
   "drivers": 43,
@@ -215,25 +215,25 @@
  },
  "race_pace_model": {
   "gbm": {
-   "mae_pct": 0.454,
-   "spearman": 0.812
+   "mae_pct": 0.453,
+   "spearman": 0.813
   },
   "quali_gap_baseline": {
-   "mae_pct": 0.493,
-   "spearman": 0.795
+   "mae_pct": 0.491,
+   "spearman": 0.796
   },
-  "races": 69,
+  "races": 70,
   "shap_mean_abs": {
-   "fp_longrun_gap": 0.05767763856011847,
-   "is_sprint": 0.014240502173912538,
-   "quali_gap_pct": 0.3038042580103667,
-   "race_track_temp": 0.039893656021518224,
-   "share_fast": 0.043592559628966424,
-   "share_slow": 0.053004290623503085,
-   "share_straight": 0.041752235798775024,
-   "team_deg_prior": 0.03373854481902775,
-   "team_racepace_prior": 0.42068915643078336,
-   "team_rmq_prior": 0.017142256843262163
+   "fp_longrun_gap": 0.0574193626871353,
+   "is_sprint": 0.014663185271067244,
+   "quali_gap_pct": 0.3024971054529399,
+   "race_track_temp": 0.0412643312715625,
+   "share_fast": 0.04608122108284712,
+   "share_slow": 0.04671349293975655,
+   "share_straight": 0.04302443557894254,
+   "team_deg_prior": 0.03060416957510338,
+   "team_racepace_prior": 0.411048902062382,
+   "team_rmq_prior": 0.01684062555113936
   }
  }
 }

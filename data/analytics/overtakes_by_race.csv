@@ -173,3 +173,4 @@ season,round,circuit_id,era,overtakes,race_laps,green_laps,method,per_lap
 2026,20,interlagos,2026,64,71,68,count_passes-v1,0.90141
 2026,21,vegas,2026,127,50,42,count_passes-v1,2.54
 2026,22,losail,2026,28,57,56,count_passes-v1,0.49123
+2026,23,yas_marina,2026,32,58,55,count_passes-v1,0.55172

@@ -21,3 +21,4 @@ season,round,circuit_id,actual,model,last_visit,previous_era_only
 2026,20,interlagos,0.9014,0.5694,0.6056,0.5387
 2026,21,vegas,2.54,1.11,0.34,1.033
 2026,22,losail,0.4912,0.4979,0.2807,0.4503
+2026,23,yas_marina,0.5517,0.9194,0.9828,0.8319

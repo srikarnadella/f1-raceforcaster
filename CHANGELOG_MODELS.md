@@ -115,3 +115,21 @@ Every promotion, rejection and rollback. Newest last.
 - Hypothesis: auto: form.form_half_life 6.0 -> 4.02
 - Composite -0.10%, bootstrap win rate 36%, checks {'composite': False, 'no_target_regression': True, 'bootstrap': False, 'calibration': True, 'leakage': True}
 - Before → after: winner_logloss 1.2115 → 1.2119, podium_brier 0.0661 → 0.0663
+
+## 2026-12-06 — simulator-tuned-2026-12-03: rejected
+- Change: `{"simulator": {"w_quali": 0.6482571136030112, "lap_noise": 0.32076082372353626, "c0": -1.0, "c1": 2.958372354941139, "c2": 3.3115693666092616, "c3": 0.15, "start_noise": 1.158635381284233, "pit_jitter": 2.5, "pace_unc": 0.28013556586030675, "team_share": 0.6, "n_sims": 1000, "weight": 0.5}}` vs champion v3
+- Hypothesis: Scheduled Optuna re-calibration of the race simulator on 2024-2025 (reports/race_sim_lab.json); settings {"w_quali": 0.648, "pace_unc": 0.28, "c1": 2.958, "c2": 3.312, "start_noise": 1.159, "lap_noise": 0.321}.
+- Composite +0.05%, bootstrap win rate 69%, checks {'composite': False, 'no_target_regression': True, 'bootstrap': False, 'calibration': True, 'leakage': True}
+- Before → after: winner_logloss 1.2167 → 1.2155, podium_brier 0.0662 → 0.0662
+
+## 2026-12-06 — drop:con_form_pos: rejected
+- Change: `{"strength": {"features": ["log_start", "quali_gap", "tm_quali_gap", "sprint_delta", "drv_form_pos", "drv_form_quali", "drv_gain", "drv_form_pos_early", "con_form_pos_early", "no_history"]}}` vs champion v3
+- Hypothesis: auto: ablate strength feature con_form_pos
+- Composite +0.54%, bootstrap win rate 90%, checks {'composite': False, 'no_target_regression': True, 'bootstrap': True, 'calibration': True, 'leakage': True}
+- Before → after: winner_logloss 1.2167 → 1.2051, podium_brier 0.0662 → 0.0663
+
+## 2026-12-06 — form.dnf_half_life=6.0: rejected
+- Change: `{"form": {"dnf_half_life": 6.0}}` vs champion v3
+- Hypothesis: auto: form.dnf_half_life 12.0 -> 6.0
+- Composite +0.02%, bootstrap win rate 92%, checks {'composite': False, 'no_target_regression': True, 'bootstrap': True, 'calibration': True, 'leakage': True}
+- Before → after: winner_logloss 1.2167 → 1.2166, podium_brier 0.0662 → 0.0662

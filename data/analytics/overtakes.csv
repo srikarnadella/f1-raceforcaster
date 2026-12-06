@@ -1516,3 +1516,21 @@ season,round,circuit_id,race_name,format,driver_id,overtakes,conceded
 2026,22,losail,Qatar Grand Prix,conventional,russell,1,0
 2026,22,losail,Qatar Grand Prix,conventional,sainz,9,0
 2026,22,losail,Qatar Grand Prix,conventional,stroll,8,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,albon,1,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,alonso,1,2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,antonelli,2,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bearman,1,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bortoleto,1,2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bottas,1,3
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,colapinto,2,0
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,gasly,1,0
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hadjar,0,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hamilton,2,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,lawson,2,0
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,leclerc,1,2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,max_verstappen,4,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,norris,0,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,perez,0,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,piastri,0,1
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,rafael_camara,2,2
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,russell,0,1
