@@ -9,8 +9,8 @@
   {
    "stops": 1,
    "plan": "M26 \u2192 H32",
-   "pace_time_s": 113.0517571105774,
-   "time_s": 113.0517571105774,
+   "pace_time_s": 113.05175711057738,
+   "time_s": 113.05175711057738,
    "delta_s": 0.0,
    "pace_only_delta_s": 0.0
   },
@@ -19,14 +19,14 @@
    "plan": "S21 \u2192 H37",
    "pace_time_s": 117.28286560035363,
    "time_s": 117.28286560035363,
-   "delta_s": 4.231108489776233,
-   "pace_only_delta_s": 4.231108489776233
+   "delta_s": 4.231108489776247,
+   "pace_only_delta_s": 4.231108489776247
   },
   {
    "stops": 2,
    "plan": "M18 \u2192 M18 \u2192 H22",
-   "pace_time_s": 120.97429449023636,
-   "time_s": 120.97429449023636,
+   "pace_time_s": 120.97429449023635,
+   "time_s": 120.97429449023635,
    "delta_s": 7.922537379658962,
    "pace_only_delta_s": 7.922537379658962
   },
@@ -35,30 +35,30 @@
    "plan": "S14 \u2192 H22 \u2192 H22",
    "pace_time_s": 121.13114253134133,
    "time_s": 121.13114253134133,
-   "delta_s": 8.079385420763927,
-   "pace_only_delta_s": 8.079385420763927
+   "delta_s": 8.079385420763941,
+   "pace_only_delta_s": 8.079385420763941
   },
   {
    "stops": 2,
    "plan": "S15 \u2192 M20 \u2192 H23",
-   "pace_time_s": 121.20724967896902,
-   "time_s": 121.20724967896902,
+   "pace_time_s": 121.207249678969,
+   "time_s": 121.207249678969,
    "delta_s": 8.155492568391622,
    "pace_only_delta_s": 8.155492568391622
   },
   {
    "stops": 1,
    "plan": "S24 \u2192 M34",
-   "pace_time_s": 123.5625123997464,
-   "time_s": 123.5625123997464,
-   "delta_s": 10.510755289168998,
-   "pace_only_delta_s": 10.510755289168998
+   "pace_time_s": 123.56251239974637,
+   "time_s": 123.56251239974637,
+   "delta_s": 10.510755289168983,
+   "pace_only_delta_s": 10.510755289168983
   }
  ],
  "strategy_inputs": {
   "deg": {
    "SOFT": 0.12749567948668278,
-   "MEDIUM": 0.07544227466189068,
+   "MEDIUM": 0.07544227466189067,
    "HARD": 0.05277625676957798
   },
   "offset": {
@@ -482,147 +482,147 @@
    "code": "HAD",
    "constructor_id": "red_bull",
    "quali_gap_pct": 0.0,
-   "proj_race_pace_gap": 0.08909101716062873
+   "proj_race_pace_gap": 0.08909101716051326
   },
   {
    "driver_id": "piastri",
    "code": "PIA",
    "constructor_id": "mclaren",
    "quali_gap_pct": 0.31683262661392764,
-   "proj_race_pace_gap": 0.1220003502020377
+   "proj_race_pace_gap": 0.12200035020217825
   },
   {
    "driver_id": "russell",
    "code": "RUS",
    "constructor_id": "mercedes",
    "quali_gap_pct": 0.2429844204106857,
-   "proj_race_pace_gap": 0.19027718081082023
+   "proj_race_pace_gap": 0.19027718081084521
   },
   {
    "driver_id": "norris",
    "code": "NOR",
    "constructor_id": "mclaren",
    "quali_gap_pct": 0.4204583353184965,
-   "proj_race_pace_gap": 0.24633400472174738
+   "proj_race_pace_gap": 0.24633400472115496
   },
   {
    "driver_id": "max_verstappen",
    "code": "VER",
    "constructor_id": "red_bull",
    "quali_gap_pct": 0.24774882081088911,
-   "proj_race_pace_gap": 0.2769754720572154
+   "proj_race_pace_gap": 0.27697547205724027
   },
   {
    "driver_id": "leclerc",
    "code": "LEC",
    "constructor_id": "ferrari",
    "quali_gap_pct": 0.5169374434227381,
-   "proj_race_pace_gap": 0.35161173032484616
+   "proj_race_pace_gap": 0.35161173032425375
   },
   {
    "driver_id": "hamilton",
    "code": "HAM",
    "constructor_id": "ferrari",
    "quali_gap_pct": 0.3204059269140913,
-   "proj_race_pace_gap": 0.5555980647171339
+   "proj_race_pace_gap": 0.5555980647171588
   },
   {
    "driver_id": "arvid_lindblad",
    "code": "LIN",
    "constructor_id": "rb",
    "quali_gap_pct": 0.9016627757396645,
-   "proj_race_pace_gap": 1.1176453872032752
+   "proj_race_pace_gap": 1.1176453872027652
   },
   {
    "driver_id": "gasly",
    "code": "GAS",
    "constructor_id": "alpine",
    "quali_gap_pct": 1.4448044213635658,
-   "proj_race_pace_gap": 1.3689695434715552
+   "proj_race_pace_gap": 1.3689695434711244
   },
   {
    "driver_id": "lawson",
    "code": "LAW",
    "constructor_id": "rb",
    "quali_gap_pct": 1.3066368097574887,
-   "proj_race_pace_gap": 1.4099405852845037
+   "proj_race_pace_gap": 1.4099405852839937
   },
   {
    "driver_id": "hulkenberg",
    "code": "HUL",
    "constructor_id": "audi",
    "quali_gap_pct": 1.4769641240649722,
-   "proj_race_pace_gap": 1.452221187141609
+   "proj_race_pace_gap": 1.4522211871410993
   },
   {
    "driver_id": "bortoleto",
    "code": "BOR",
    "constructor_id": "audi",
    "quali_gap_pct": 1.8104721520796563,
-   "proj_race_pace_gap": 1.5063734018302917
+   "proj_race_pace_gap": 1.5063734018297819
   },
   {
    "driver_id": "bearman",
    "code": "BEA",
    "constructor_id": "haas",
    "quali_gap_pct": 1.896231359283429,
-   "proj_race_pace_gap": 1.5344816095872824
+   "proj_race_pace_gap": 1.5344816095867722
   },
   {
    "driver_id": "colapinto",
    "code": "COL",
    "constructor_id": "alpine",
    "quali_gap_pct": 1.6246605364714783,
-   "proj_race_pace_gap": 1.6768564951258234
+   "proj_race_pace_gap": 1.6768564951252773
   },
   {
    "driver_id": "sainz",
    "code": "SAI",
    "constructor_id": "williams",
    "quali_gap_pct": 2.1975796845966844,
-   "proj_race_pace_gap": 1.8728805955147507
+   "proj_race_pace_gap": 1.8728805955142402
   },
   {
    "driver_id": "rafael_camara",
    "code": "CAM",
    "constructor_id": "haas",
    "quali_gap_pct": 2.98013245033113,
-   "proj_race_pace_gap": 2.1946386885150297
+   "proj_race_pace_gap": 2.194638688514635
   },
   {
    "driver_id": "alonso",
    "code": "ALO",
    "constructor_id": "aston_martin",
    "quali_gap_pct": 3.045642955834005,
-   "proj_race_pace_gap": 2.2589077237048203
+   "proj_race_pace_gap": 2.258907723704425
   },
   {
    "driver_id": "albon",
    "code": "ALB",
    "constructor_id": "williams",
    "quali_gap_pct": 2.5561008147124697,
-   "proj_race_pace_gap": 2.2701379164330797
+   "proj_race_pace_gap": 2.270137916432569
   },
   {
    "driver_id": "stroll",
    "code": "STR",
    "constructor_id": "aston_martin",
    "quali_gap_pct": 3.3993996855495645,
-   "proj_race_pace_gap": 2.591080963163675
+   "proj_race_pace_gap": 2.5910809631632796
   },
   {
    "driver_id": "bottas",
    "code": "BOT",
    "constructor_id": "cadillac",
    "quali_gap_pct": 3.4482347896517274,
-   "proj_race_pace_gap": 2.965502678573072
+   "proj_race_pace_gap": 2.965502678572613
   },
   {
    "driver_id": "perez",
    "code": "PER",
    "constructor_id": "cadillac",
    "quali_gap_pct": 3.618562103959211,
-   "proj_race_pace_gap": 2.965502678573072
+   "proj_race_pace_gap": 2.965502678572613
   }
  ]
 }
