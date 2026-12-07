@@ -2977,25 +2977,25 @@ season,round,circuit_id,race_name,format,session,constructor_id,team_name,team_c
 2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,mercedes,Mercedes,#00D7B6,SOFT,0.0542,8,False
 2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,red_bull,Red Bull Racing,#4781D7,SOFT,0.0514,9,False
 2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,FP2,williams,Williams,#1868DB,SOFT,0.1017,14,False
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,alpine,Alpine,#00A1E8,HARD,0.1302,17,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,alpine,Alpine,#00A1E8,MEDIUM,0.0553,39,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,alpine,Alpine,#00A1E8,SOFT,0.0825,20,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,aston_martin,Aston Martin,#229971,MEDIUM,0.1372,31,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,aston_martin,Aston Martin,#229971,SOFT,0.0887,52,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,audi,Audi,#F50537,MEDIUM,0.091,29,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,audi,Audi,#F50537,SOFT,0.0899,39,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,cadillac,Cadillac,#909090,MEDIUM,0.1675,20,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,cadillac,Cadillac,#909090,SOFT,0.1491,36,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,ferrari,Ferrari,#ED1131,MEDIUM,0.1341,33,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,ferrari,Ferrari,#ED1131,SOFT,0.1136,37,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,haas,Haas F1 Team,#9C9FA2,MEDIUM,0.1037,28,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,haas,Haas F1 Team,#9C9FA2,SOFT,0.1034,50,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mclaren,McLaren,#F47600,MEDIUM,0.1274,41,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mclaren,McLaren,#F47600,SOFT,0.0789,56,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mercedes,Mercedes,#00D7B6,MEDIUM,0.1122,25,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mercedes,Mercedes,#00D7B6,SOFT,0.0765,43,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,rb,Racing Bulls,#6C98FF,MEDIUM,0.0447,49,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,MEDIUM,0.1789,34,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,SOFT,0.0999,39,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,williams,Williams,#1868DB,MEDIUM,0.189,14,True
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,williams,Williams,#1868DB,SOFT,0.0886,56,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,alpine,Alpine,#00A1E8,HARD,0.1285,17,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,alpine,Alpine,#00A1E8,MEDIUM,0.0519,50,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,alpine,Alpine,#00A1E8,SOFT,0.0874,33,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,aston_martin,Aston Martin,#229971,MEDIUM,0.1331,31,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,aston_martin,Aston Martin,#229971,SOFT,0.0942,66,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,audi,Audi,#F50537,MEDIUM,0.0839,29,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,audi,Audi,#F50537,SOFT,0.0946,52,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,cadillac,Cadillac,#909090,MEDIUM,0.1882,34,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,cadillac,Cadillac,#909090,SOFT,0.1446,36,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,ferrari,Ferrari,#ED1131,MEDIUM,0.1294,33,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,ferrari,Ferrari,#ED1131,SOFT,0.1103,64,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,haas,Haas F1 Team,#9C9FA2,MEDIUM,0.0969,28,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,haas,Haas F1 Team,#9C9FA2,SOFT,0.0995,70,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mclaren,McLaren,#F47600,MEDIUM,0.1206,41,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mclaren,McLaren,#F47600,SOFT,0.0748,58,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mercedes,Mercedes,#00D7B6,MEDIUM,0.1086,25,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,mercedes,Mercedes,#00D7B6,SOFT,0.0735,71,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,rb,Racing Bulls,#6C98FF,MEDIUM,0.0377,50,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,MEDIUM,0.1804,34,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,red_bull,Red Bull Racing,#4781D7,SOFT,0.0973,61,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,williams,Williams,#1868DB,MEDIUM,0.1882,26,True
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,R,williams,Williams,#1868DB,SOFT,0.0833,71,True

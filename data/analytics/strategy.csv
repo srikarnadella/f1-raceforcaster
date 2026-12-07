@@ -1,157 +1,157 @@
 stops,plan,pace_time_s,time_s,delta_s,pace_only_delta_s,circuit_id,race_name
-1,S47 → M10,48.54,53.15,0,0,albert_park,Australian Grand Prix
-1,S49 → H8,49.7,54.31,1.158,1.158,albert_park,Australian Grand Prix
-2,S26 → S26 → M5,60.09,69.31,16.16,11.55,albert_park,Australian Grand Prix
-2,S26 → S26 → H5,60.87,70.08,16.93,12.33,albert_park,Australian Grand Prix
-2,S42 → M7 → M8,69.59,78.8,25.65,21.04,albert_park,Australian Grand Prix
-1,M26 → H31,81.88,86.49,33.34,33.34,albert_park,Australian Grand Prix
-1,M30 → H26,89.62,89.62,0,0,americas,United States Grand Prix
-1,S22 → M34,90.23,90.23,0.6119,0.6119,americas,United States Grand Prix
-2,S14 → M21 → M21,91.31,91.31,1.695,1.695,americas,United States Grand Prix
-2,M20 → M20 → H16,93.9,93.9,4.276,4.276,americas,United States Grand Prix
-2,S16 → S16 → M24,95.3,95.3,5.679,5.679,americas,United States Grand Prix
-1,S23 → H33,99.92,99.92,10.3,10.3,americas,United States Grand Prix
-2,S20 → S20 → H17,121,125.7,0,0,bahrain,Bahrain Grand Prix
-1,S30 → H27,125.9,128.3,2.6,4.944,bahrain,Bahrain Grand Prix
-2,S21 → S22 → M14,124.5,129.2,3.547,3.547,bahrain,Bahrain Grand Prix
-2,S21 → H18 → H18,128.2,132.9,7.184,7.184,bahrain,Bahrain Grand Prix
-1,S33 → M24,136,138.4,12.71,15.06,bahrain,Bahrain Grand Prix
-3,S15 → S15 → S15 → H12,131.5,138.5,12.87,10.53,bahrain,Bahrain Grand Prix
-1,S40 → M11,47.48,49.23,0,0,baku,Azerbaijan Grand Prix
-1,S46 → H5,50.53,52.28,3.054,3.054,baku,Azerbaijan Grand Prix
-2,S23 → S23 → M5,63.38,66.88,17.65,15.9,baku,Azerbaijan Grand Prix
-2,S23 → S23 → H5,65.49,68.98,19.75,18.01,baku,Azerbaijan Grand Prix
-2,S35 → M8 → M8,70.87,74.37,25.14,23.39,baku,Azerbaijan Grand Prix
-1,M27 → H24,77.44,79.18,29.96,29.96,baku,Azerbaijan Grand Prix
+1,S47 → M10,48.46,53.07,0,0,albert_park,Australian Grand Prix
+1,S49 → H8,49.61,54.22,1.156,1.156,albert_park,Australian Grand Prix
+2,S26 → S26 → M5,60.04,69.26,16.19,11.59,albert_park,Australian Grand Prix
+2,S26 → S26 → H5,60.82,70.03,16.97,12.36,albert_park,Australian Grand Prix
+2,S42 → M7 → M8,69.52,78.73,25.67,21.06,albert_park,Australian Grand Prix
+1,M26 → H31,81.85,86.46,33.39,33.39,albert_park,Australian Grand Prix
+1,M30 → H26,89.57,89.57,0,0,americas,United States Grand Prix
+1,S22 → M34,90.23,90.23,0.6611,0.6611,americas,United States Grand Prix
+2,S14 → M21 → M21,91.3,91.3,1.724,1.724,americas,United States Grand Prix
+2,M20 → M20 → H16,93.86,93.86,4.284,4.284,americas,United States Grand Prix
+2,S16 → S16 → M24,95.33,95.33,5.762,5.762,americas,United States Grand Prix
+1,S23 → H33,99.98,99.98,10.41,10.41,americas,United States Grand Prix
+2,S20 → S20 → H17,121.1,125.8,0,0,bahrain,Bahrain Grand Prix
+1,S30 → H27,126.1,128.4,2.602,4.947,bahrain,Bahrain Grand Prix
+2,S21 → S22 → M14,124.6,129.3,3.536,3.536,bahrain,Bahrain Grand Prix
+2,S21 → H18 → H18,128.2,132.9,7.118,7.118,bahrain,Bahrain Grand Prix
+1,S33 → M24,136.1,138.4,12.65,15,bahrain,Bahrain Grand Prix
+3,S15 → S15 → S15 → H12,131.6,138.7,12.86,10.52,bahrain,Bahrain Grand Prix
+1,S40 → M11,47.5,49.24,0,0,baku,Azerbaijan Grand Prix
+1,S46 → H5,50.56,52.31,3.066,3.066,baku,Azerbaijan Grand Prix
+2,S23 → S23 → M5,63.39,66.89,17.65,15.9,baku,Azerbaijan Grand Prix
+2,S23 → S23 → H5,65.5,69,19.75,18,baku,Azerbaijan Grand Prix
+2,S35 → M8 → M8,70.88,74.38,25.14,23.39,baku,Azerbaijan Grand Prix
+1,M27 → H24,77.4,79.15,29.9,29.9,baku,Azerbaijan Grand Prix
 2,S22 → H22 → H22,107.1,114.5,0,0,catalunya,Barcelona Grand Prix
-2,S22 → S22 → H22,108,115.4,0.9443,0.9443,catalunya,Barcelona Grand Prix
-1,S34 → H32,111.8,115.5,0.9648,4.677,catalunya,Barcelona Grand Prix
-2,M18 → H24 → H24,113.1,120.5,6.046,6.046,catalunya,Barcelona Grand Prix
-3,S17 → H15 → H17 → H17,117.1,128.2,13.7,9.987,catalunya,Barcelona Grand Prix
-1,S38 → M28,125,128.7,14.22,17.93,catalunya,Barcelona Grand Prix
-2,S23 → S23 → M24,122.9,133.1,0,0,hungaroring,Hungarian Grand Prix
-2,S24 → S24 → H22,125.3,135.4,2.373,2.373,hungaroring,Hungarian Grand Prix
-1,S32 → M38,130.9,136,2.889,7.966,hungaroring,Hungarian Grand Prix
-2,S22 → M24 → M24,127.4,137.5,4.448,4.448,hungaroring,Hungarian Grand Prix
-1,S35 → H35,137.1,142.1,9.065,14.14,hungaroring,Hungarian Grand Prix
-1,M38 → H32,138,143.1,10.03,15.11,hungaroring,Hungarian Grand Prix
-1,M32 → H31,94.19,99.12,0,0,imola,Emilia Romagna Grand Prix
-1,S21 → M42,108.6,113.5,14.43,14.43,imola,Emilia Romagna Grand Prix
-1,S21 → H42,109,113.9,14.83,14.83,imola,Emilia Romagna Grand Prix
-2,M21 → H21 → H21,107.7,117.5,18.4,13.47,imola,Emilia Romagna Grand Prix
-2,M21 → M21 → H21,107.8,117.7,18.56,13.64,imola,Emilia Romagna Grand Prix
-2,S13 → H25 → H25,112.7,122.6,23.46,18.53,imola,Emilia Romagna Grand Prix
-2,S20 → M25 → M25,103.4,105.1,0,0,interlagos,Brazilian Grand Prix
-1,M36 → H34,105.2,106,0.9518,1.799,interlagos,Brazilian Grand Prix
-1,S31 → M39,106,106.9,1.807,2.654,interlagos,Brazilian Grand Prix
-2,M24 → M24 → H22,105.4,107.1,1.988,1.988,interlagos,Brazilian Grand Prix
-2,S22 → S22 → M26,106.5,108.2,3.126,3.126,interlagos,Brazilian Grand Prix
-1,S32 → H38,112.1,112.9,7.844,8.691,interlagos,Brazilian Grand Prix
-1,M26 → H24,69.46,72.33,0,0,jeddah,Saudi Arabian Grand Prix
-1,S19 → M31,69.61,72.48,0.1473,0.1473,jeddah,Saudi Arabian Grand Prix
-1,S19 → H31,74.56,77.43,5.099,5.099,jeddah,Saudi Arabian Grand Prix
-2,S12 → M19 → M19,79.52,85.26,12.93,10.06,jeddah,Saudi Arabian Grand Prix
-2,S14 → S14 → M22,81.05,86.79,14.46,11.59,jeddah,Saudi Arabian Grand Prix
-2,M18 → M18 → H14,82,87.74,15.41,12.54,jeddah,Saudi Arabian Grand Prix
-1,M22 → H35,88.56,93.21,0,0,losail,Qatar Grand Prix
-1,S14 → H43,94.93,99.58,6.367,6.367,losail,Qatar Grand Prix
-2,M13 → H22 → H22,103.8,113.1,19.93,15.28,losail,Qatar Grand Prix
-2,S9 → H24 → H24,104.9,114.2,20.98,16.33,losail,Qatar Grand Prix
-2,M16 → M16 → H25,108.1,117.3,24.14,19.49,losail,Qatar Grand Prix
-1,S19 → M38,113.5,118.2,24.98,24.98,losail,Qatar Grand Prix
+2,S22 → S22 → H22,108.1,115.5,0.9748,0.9748,catalunya,Barcelona Grand Prix
+1,S34 → H32,111.8,115.5,0.9996,4.712,catalunya,Barcelona Grand Prix
+2,M18 → H24 → H24,113.1,120.5,6.001,6.001,catalunya,Barcelona Grand Prix
+3,S15 → H17 → H17 → H17,117.1,128.2,13.69,9.977,catalunya,Barcelona Grand Prix
+1,S38 → M28,125,128.8,14.24,17.95,catalunya,Barcelona Grand Prix
+2,S23 → S23 → M24,123,133.1,0,0,hungaroring,Hungarian Grand Prix
+2,S24 → S24 → H22,125.4,135.5,2.406,2.406,hungaroring,Hungarian Grand Prix
+1,S32 → M38,130.9,136,2.84,7.917,hungaroring,Hungarian Grand Prix
+2,S22 → M24 → M24,127.3,137.5,4.37,4.37,hungaroring,Hungarian Grand Prix
+1,S34 → H36,137.1,142.2,9.091,14.17,hungaroring,Hungarian Grand Prix
+1,M38 → H32,137.9,143,9.894,14.97,hungaroring,Hungarian Grand Prix
+1,M32 → H31,94.11,99.04,0,0,imola,Emilia Romagna Grand Prix
+1,S21 → M42,108.6,113.5,14.46,14.46,imola,Emilia Romagna Grand Prix
+1,S21 → H42,109.1,114,14.96,14.96,imola,Emilia Romagna Grand Prix
+2,M21 → H21 → H21,107.6,117.5,18.44,13.51,imola,Emilia Romagna Grand Prix
+2,M21 → M21 → H21,107.8,117.6,18.58,13.65,imola,Emilia Romagna Grand Prix
+2,S13 → H25 → H25,112.7,122.6,23.55,18.63,imola,Emilia Romagna Grand Prix
+2,S20 → M25 → M25,103.3,105,0,0,interlagos,Brazilian Grand Prix
+1,M36 → H34,105.1,105.9,0.8937,1.741,interlagos,Brazilian Grand Prix
+1,S31 → M39,106,106.9,1.843,2.69,interlagos,Brazilian Grand Prix
+2,M24 → M24 → H22,105.3,107,1.948,1.948,interlagos,Brazilian Grand Prix
+2,S22 → S22 → M26,106.6,108.3,3.231,3.231,interlagos,Brazilian Grand Prix
+1,S32 → H38,112.2,113,7.99,8.837,interlagos,Brazilian Grand Prix
+1,M26 → H24,69.42,72.28,0,0,jeddah,Saudi Arabian Grand Prix
+1,S19 → M31,69.6,72.47,0.1814,0.1814,jeddah,Saudi Arabian Grand Prix
+1,S19 → H31,74.6,77.47,5.183,5.183,jeddah,Saudi Arabian Grand Prix
+2,S12 → M19 → M19,79.5,85.24,12.95,10.09,jeddah,Saudi Arabian Grand Prix
+2,S14 → S14 → M22,81.08,86.81,14.53,11.66,jeddah,Saudi Arabian Grand Prix
+2,M18 → M18 → H14,81.96,87.7,15.41,12.55,jeddah,Saudi Arabian Grand Prix
+1,M22 → H35,88.55,93.19,0,0,losail,Qatar Grand Prix
+1,S14 → H43,94.97,99.61,6.422,6.422,losail,Qatar Grand Prix
+2,M13 → H22 → H22,103.8,113.1,19.94,15.29,losail,Qatar Grand Prix
+2,S9 → H24 → H24,104.9,114.2,21.01,16.37,losail,Qatar Grand Prix
+2,M16 → M16 → H25,108,117.3,24.14,19.49,losail,Qatar Grand Prix
+1,S18 → M39,113.6,118.2,25.03,25.03,losail,Qatar Grand Prix
 1,S15 → H42,61.88,65.87,0,0,madring,Spanish Grand Prix
-1,M16 → H41,63.11,67.1,1.227,1.227,madring,Spanish Grand Prix
-2,S9 → H24 → H24,73.36,81.35,15.47,11.48,madring,Spanish Grand Prix
-2,M8 → H24 → H25,74.53,82.51,16.64,12.65,madring,Spanish Grand Prix
-2,S12 → S12 → H33,80.81,88.79,22.92,18.93,madring,Spanish Grand Prix
-1,S27 → M30,90.18,94.17,28.3,28.3,madring,Spanish Grand Prix
-1,S35 → M27,78.96,84.39,0,0,marina_bay,Singapore Grand Prix
-1,S37 → H25,84.91,90.33,5.942,5.942,marina_bay,Singapore Grand Prix
-2,S22 → S23 → M17,88.44,99.29,14.9,9.479,marina_bay,Singapore Grand Prix
-1,M33 → H29,93.87,99.3,14.91,14.91,marina_bay,Singapore Grand Prix
-2,S24 → S24 → H14,91.88,102.7,18.34,12.92,marina_bay,Singapore Grand Prix
-2,S24 → M19 → M19,92.14,103,18.6,13.18,marina_bay,Singapore Grand Prix
-1,S31 → H26,61.4,61.79,0,0,miami,Miami Grand Prix
-1,S30 → M27,61.41,61.8,0.007412,0.007412,miami,Miami Grand Prix
-1,M29 → H28,68.29,68.68,6.893,6.893,miami,Miami Grand Prix
-2,S21 → S21 → H15,69.76,70.54,8.751,8.361,miami,Miami Grand Prix
-2,S21 → S21 → M15,70,70.78,8.992,8.602,miami,Miami Grand Prix
-2,S23 → H17 → H17,74.77,75.55,13.76,13.37,miami,Miami Grand Prix
-1,M39 → H39,100.7,111.6,0,0,monaco,Monaco Grand Prix
-1,S32 → H46,107.1,118.1,6.444,6.444,monaco,Monaco Grand Prix
-1,S32 → M46,108.3,119.2,7.603,7.603,monaco,Monaco Grand Prix
-2,M26 → H26 → H26,102.8,124.6,13.03,2.094,monaco,Monaco Grand Prix
-2,S21 → H28 → H29,103.2,125.1,13.5,2.566,monaco,Monaco Grand Prix
-2,M26 → M26 → H26,104.3,126.2,14.59,3.658,monaco,Monaco Grand Prix
-1,S24 → H28,68.42,68.42,0,0,monza,Italian Grand Prix
-1,S25 → M27,68.78,68.78,0.352,0.352,monza,Italian Grand Prix
-1,M25 → H27,71.31,71.31,2.885,2.885,monza,Italian Grand Prix
-2,S17 → S18 → M17,87.67,87.67,19.25,19.25,monza,Italian Grand Prix
-2,S17 → S18 → H17,87.85,87.85,19.43,19.43,monza,Italian Grand Prix
-2,S18 → M17 → M17,90.68,90.68,22.25,22.25,monza,Italian Grand Prix
-1,M33 → H37,101,105.5,0,1.375,red_bull_ring,Austrian Grand Prix
-1,S32 → H38,102.4,106.9,1.351,2.726,red_bull_ring,Austrian Grand Prix
-2,M22 → M23 → H25,99.64,108.6,3.118,0,red_bull_ring,Austrian Grand Prix
-2,M22 → H24 → H24,99.95,108.9,3.427,0.309,red_bull_ring,Austrian Grand Prix
-2,S23 → M23 → M24,100.3,109.3,3.762,0.6442,red_bull_ring,Austrian Grand Prix
-1,S35 → M35,104.9,109.4,3.872,5.246,red_bull_ring,Austrian Grand Prix
-1,S30 → M41,119.2,123.8,0,2.322,rodriguez,Mexico City Grand Prix
-2,S20 → M25 → M26,116.9,126,2.214,0,rodriguez,Mexico City Grand Prix
-2,S21 → S22 → M28,117.3,126.4,2.637,0.4235,rodriguez,Mexico City Grand Prix
-1,M36 → H35,124.2,128.8,4.996,7.318,rodriguez,Mexico City Grand Prix
-1,S29 → H42,129,133.6,9.816,12.14,rodriguez,Mexico City Grand Prix
-2,M25 → M25 → H21,125.5,134.6,10.82,8.604,rodriguez,Mexico City Grand Prix
-1,S26 → M29,88.75,89.58,0,0,sepang,Bahrain Grand Prix in Malaysia
-1,S26 → H29,94.58,95.41,5.824,5.824,sepang,Bahrain Grand Prix in Malaysia
-1,M28 → H27,96.52,97.35,7.765,7.765,sepang,Bahrain Grand Prix in Malaysia
-2,S18 → S18 → M19,97.17,98.83,9.247,8.416,sepang,Bahrain Grand Prix in Malaysia
-2,S18 → M18 → M19,100.1,101.8,12.18,11.35,sepang,Bahrain Grand Prix in Malaysia
-2,S19 → S19 → H17,101.7,103.4,13.78,12.95,sepang,Bahrain Grand Prix in Malaysia
+1,M16 → H41,63.09,67.08,1.21,1.21,madring,Spanish Grand Prix
+2,S9 → H24 → H24,73.36,81.34,15.47,11.48,madring,Spanish Grand Prix
+2,M8 → H24 → H25,74.52,82.5,16.63,12.64,madring,Spanish Grand Prix
+2,S12 → S12 → H33,80.81,88.8,22.92,18.93,madring,Spanish Grand Prix
+1,S27 → M30,90.16,94.15,28.28,28.28,madring,Spanish Grand Prix
+1,S35 → M27,78.96,84.38,0,0,marina_bay,Singapore Grand Prix
+1,S37 → H25,84.94,90.36,5.977,5.977,marina_bay,Singapore Grand Prix
+1,M33 → H29,93.81,99.23,14.85,14.85,marina_bay,Singapore Grand Prix
+2,S22 → S23 → M17,88.46,99.3,14.92,9.498,marina_bay,Singapore Grand Prix
+2,S24 → S24 → H14,91.92,102.8,18.38,12.96,marina_bay,Singapore Grand Prix
+2,S24 → M19 → M19,92.12,103,18.58,13.16,marina_bay,Singapore Grand Prix
+1,S30 → M27,61.42,61.81,0,0,miami,Miami Grand Prix
+1,S31 → H26,61.44,61.84,0.02293,0.02293,miami,Miami Grand Prix
+1,M29 → H28,68.25,68.64,6.828,6.828,miami,Miami Grand Prix
+2,S21 → S21 → H15,69.81,70.59,8.775,8.385,miami,Miami Grand Prix
+2,S21 → S21 → M15,70.04,70.82,9.008,8.618,miami,Miami Grand Prix
+2,S23 → H17 → H17,74.79,75.57,13.76,13.37,miami,Miami Grand Prix
+1,M39 → H39,100.6,111.6,0,0,monaco,Monaco Grand Prix
+1,S32 → H46,107.2,118.1,6.569,6.569,monaco,Monaco Grand Prix
+1,S31 → M47,108.3,119.2,7.668,7.668,monaco,Monaco Grand Prix
+2,M26 → H26 → H26,102.7,124.6,13.06,2.122,monaco,Monaco Grand Prix
+2,S21 → H28 → H29,103.3,125.1,13.59,2.649,monaco,Monaco Grand Prix
+2,M26 → M26 → H26,104.3,126.2,14.6,3.668,monaco,Monaco Grand Prix
+1,S24 → H28,68.45,68.45,0,0,monza,Italian Grand Prix
+1,S25 → M27,68.78,68.78,0.3289,0.3289,monza,Italian Grand Prix
+1,M25 → H27,71.28,71.28,2.833,2.833,monza,Italian Grand Prix
+2,S17 → S18 → M17,87.69,87.69,19.24,19.24,monza,Italian Grand Prix
+2,S17 → S18 → H17,87.88,87.88,19.43,19.43,monza,Italian Grand Prix
+2,S18 → M17 → M17,90.67,90.67,22.22,22.22,monza,Italian Grand Prix
+1,M33 → H37,101,105.5,0,1.366,red_bull_ring,Austrian Grand Prix
+1,S32 → H38,102.4,106.9,1.449,2.815,red_bull_ring,Austrian Grand Prix
+2,M22 → M23 → H25,99.59,108.6,3.127,0,red_bull_ring,Austrian Grand Prix
+2,M22 → H24 → H24,99.92,108.9,3.458,0.3313,red_bull_ring,Austrian Grand Prix
+2,S23 → M23 → M24,100.3,109.2,3.794,0.6676,red_bull_ring,Austrian Grand Prix
+1,S35 → M35,104.9,109.4,3.928,5.294,red_bull_ring,Austrian Grand Prix
+1,S30 → M41,119.2,123.8,0,2.352,rodriguez,Mexico City Grand Prix
+2,S20 → M25 → M26,116.9,126,2.184,0,rodriguez,Mexico City Grand Prix
+2,S21 → S22 → M28,117.4,126.5,2.683,0.4985,rodriguez,Mexico City Grand Prix
+1,M36 → H35,124.2,128.7,4.918,7.269,rodriguez,Mexico City Grand Prix
+1,S29 → H42,129.1,133.6,9.874,12.23,rodriguez,Mexico City Grand Prix
+2,M25 → M25 → H21,125.4,134.5,10.75,8.564,rodriguez,Mexico City Grand Prix
+1,S26 → M29,88.72,89.55,0,0,sepang,Bahrain Grand Prix in Malaysia
+1,S26 → H29,94.61,95.44,5.882,5.882,sepang,Bahrain Grand Prix in Malaysia
+1,M28 → H27,96.45,97.28,7.725,7.725,sepang,Bahrain Grand Prix in Malaysia
+2,S18 → S18 → M19,97.18,98.84,9.284,8.452,sepang,Bahrain Grand Prix in Malaysia
+2,S18 → M18 → M19,100.1,101.7,12.17,11.34,sepang,Bahrain Grand Prix in Malaysia
+2,S19 → S19 → H17,101.7,103.4,13.85,13.02,sepang,Bahrain Grand Prix in Malaysia
 1,S21 → H35,107,107,0,0,shanghai,Chinese Grand Prix
-1,M20 → H36,111.1,111.1,4.067,4.067,shanghai,Chinese Grand Prix
-2,S14 → H21 → H21,117.5,117.5,10.49,10.49,shanghai,Chinese Grand Prix
-2,S16 → S16 → H24,117.8,117.8,10.85,10.85,shanghai,Chinese Grand Prix
-2,M13 → H21 → H22,120.5,120.5,13.48,13.48,shanghai,Chinese Grand Prix
-1,S28 → M28,124.9,124.9,17.9,17.9,shanghai,Chinese Grand Prix
-1,M24 → H28,64.53,68.16,0,0,silverstone,British Grand Prix
-1,S17 → H35,70.59,74.23,6.065,6.065,silverstone,British Grand Prix
-1,S18 → M34,71.52,75.16,6.998,6.998,silverstone,British Grand Prix
-2,M17 → M17 → H18,80.08,87.35,19.19,15.56,silverstone,British Grand Prix
-2,S12 → M20 → M20,81.26,88.53,20.37,16.74,silverstone,British Grand Prix
-2,M17 → H17 → H18,81.42,88.69,20.53,16.89,silverstone,British Grand Prix
-1,S25 → H19,70.63,70.98,0,0,spa,Belgian Grand Prix
-1,S29 → M15,74.67,75.02,4.046,4.046,spa,Belgian Grand Prix
-2,S18 → S18 → H8,77.3,78,7.027,6.676,spa,Belgian Grand Prix
-2,S18 → S19 → M7,77.69,78.39,7.418,7.067,spa,Belgian Grand Prix
+1,M20 → H36,111,111,3.995,3.995,shanghai,Chinese Grand Prix
+2,S14 → H21 → H21,117.5,117.5,10.47,10.47,shanghai,Chinese Grand Prix
+2,S16 → S16 → H24,117.9,117.9,10.87,10.87,shanghai,Chinese Grand Prix
+2,M13 → H21 → H22,120.5,120.5,13.43,13.43,shanghai,Chinese Grand Prix
+1,S28 → M28,124.9,124.9,17.88,17.88,shanghai,Chinese Grand Prix
+1,M24 → H28,64.51,68.14,0,0,silverstone,British Grand Prix
+1,S17 → H35,70.6,74.23,6.091,6.091,silverstone,British Grand Prix
+1,S18 → M34,71.5,75.14,6.993,6.993,silverstone,British Grand Prix
+2,M17 → M17 → H18,80.07,87.34,19.19,15.56,silverstone,British Grand Prix
+2,S12 → M20 → M20,81.24,88.51,20.37,16.74,silverstone,British Grand Prix
+2,M17 → H17 → H18,81.41,88.68,20.53,16.9,silverstone,British Grand Prix
+1,S25 → H19,70.62,70.97,0,0,spa,Belgian Grand Prix
+1,S29 → M15,74.65,75,4.029,4.029,spa,Belgian Grand Prix
+2,S18 → S18 → H8,77.29,78,7.029,6.678,spa,Belgian Grand Prix
+2,S18 → S19 → M7,77.68,78.38,7.416,7.065,spa,Belgian Grand Prix
 2,S20 → H12 → H12,87.21,87.91,16.94,16.59,spa,Belgian Grand Prix
-1,M16 → H28,89.71,90.06,19.08,19.08,spa,Belgian Grand Prix
-1,M25 → H28,94.31,97.36,0,0,suzuka,Japanese Grand Prix
-1,S24 → M29,95.7,98.76,1.395,1.395,suzuka,Japanese Grand Prix
-1,S23 → H30,96.11,99.17,1.806,1.806,suzuka,Japanese Grand Prix
-2,S17 → S17 → M19,101.3,107.4,10.08,7.027,suzuka,Japanese Grand Prix
-2,S16 → M18 → M19,101.7,107.8,10.4,7.345,suzuka,Japanese Grand Prix
-2,S16 → S17 → H20,102.9,109,11.64,8.58,suzuka,Japanese Grand Prix
-1,S19 → M31,63.75,63.75,0,0,vegas,Las Vegas Grand Prix
-1,M33 → H17,67.59,67.59,3.84,3.84,vegas,Las Vegas Grand Prix
-1,S26 → H24,73.14,73.14,9.386,9.386,vegas,Las Vegas Grand Prix
-2,S13 → M18 → M19,94,94,30.25,30.25,vegas,Las Vegas Grand Prix
-2,S14 → S14 → M22,94.73,94.73,30.98,30.98,vegas,Las Vegas Grand Prix
-2,M20 → M21 → H9,96.72,96.72,32.96,32.96,vegas,Las Vegas Grand Prix
-1,S59 → M10,40.68,45.31,0,0,villeneuve,Canadian Grand Prix
-1,S64 → H5,41.99,46.62,1.308,1.308,villeneuve,Canadian Grand Prix
-2,S32 → S32 → M5,59.49,68.76,23.44,18.81,villeneuve,Canadian Grand Prix
-2,S32 → S32 → H5,60.44,69.71,24.4,19.76,villeneuve,Canadian Grand Prix
-1,M36 → H33,67.44,72.07,26.76,26.76,villeneuve,Canadian Grand Prix
-2,S53 → M8 → M8,65.36,74.62,29.31,24.68,villeneuve,Canadian Grand Prix
-1,S27 → M31,107.8,108.8,0,0,yas_marina,Abu Dhabi Grand Prix
-2,S19 → S19 → M20,108.2,110.4,1.543,0.4635,yas_marina,Abu Dhabi Grand Prix
-1,S27 → H31,110.6,111.7,2.833,2.833,yas_marina,Abu Dhabi Grand Prix
-1,M29 → H29,111.7,112.8,3.916,3.916,yas_marina,Abu Dhabi Grand Prix
-2,S19 → S19 → H20,110.6,112.8,3.954,2.875,yas_marina,Abu Dhabi Grand Prix
-2,S19 → M19 → M20,111,113.2,4.315,3.236,yas_marina,Abu Dhabi Grand Prix
-1,S32 → H40,114.9,120.2,0,4.868,zandvoort,Dutch Grand Prix
-2,S24 → S24 → M24,110,120.6,0.4398,0,zandvoort,Dutch Grand Prix
-2,S23 → S23 → H26,110.2,120.8,0.5894,0.1496,zandvoort,Dutch Grand Prix
-1,M34 → H38,117.2,122.5,2.284,7.152,zandvoort,Dutch Grand Prix
-1,S35 → M37,117.3,122.7,2.444,7.312,zandvoort,Dutch Grand Prix
-2,S24 → M24 → M24,113.1,123.7,3.496,3.057,zandvoort,Dutch Grand Prix
+1,M16 → H28,89.69,90.04,19.07,19.07,spa,Belgian Grand Prix
+1,M25 → H28,94.26,97.31,0,0,suzuka,Japanese Grand Prix
+1,S24 → M29,95.73,98.79,1.476,1.476,suzuka,Japanese Grand Prix
+1,S22 → H31,96.18,99.24,1.925,1.925,suzuka,Japanese Grand Prix
+2,S16 → S17 → M20,101.4,107.5,10.2,7.143,suzuka,Japanese Grand Prix
+2,S16 → M18 → M19,101.6,107.8,10.45,7.389,suzuka,Japanese Grand Prix
+2,S16 → S17 → H20,103,109.1,11.77,8.714,suzuka,Japanese Grand Prix
+1,S19 → M31,63.74,63.74,0,0,vegas,Las Vegas Grand Prix
+1,M33 → H17,67.53,67.53,3.798,3.798,vegas,Las Vegas Grand Prix
+1,S26 → H24,73.2,73.2,9.461,9.461,vegas,Las Vegas Grand Prix
+2,S12 → M19 → M19,93.98,93.98,30.24,30.24,vegas,Las Vegas Grand Prix
+2,S14 → S14 → M22,94.74,94.74,31.01,31.01,vegas,Las Vegas Grand Prix
+2,M20 → M21 → H9,96.67,96.67,32.94,32.94,vegas,Las Vegas Grand Prix
+1,S59 → M10,40.71,45.34,0,0,villeneuve,Canadian Grand Prix
+1,S64 → H5,42.02,46.66,1.317,1.317,villeneuve,Canadian Grand Prix
+2,S32 → S32 → M5,59.51,68.78,23.44,18.8,villeneuve,Canadian Grand Prix
+2,S32 → S32 → H5,60.46,69.73,24.39,19.76,villeneuve,Canadian Grand Prix
+1,M36 → H33,67.39,72.02,26.68,26.68,villeneuve,Canadian Grand Prix
+2,S53 → M8 → M8,65.38,74.64,29.3,24.67,villeneuve,Canadian Grand Prix
+1,S27 → M31,109.3,110.4,0,0,yas_marina,Abu Dhabi Grand Prix
+2,S19 → S19 → M20,109.8,111.9,1.521,0.4421,yas_marina,Abu Dhabi Grand Prix
+1,S27 → H31,112.7,113.8,3.363,3.363,yas_marina,Abu Dhabi Grand Prix
+2,S19 → S19 → H20,112.3,114.5,4.092,3.012,yas_marina,Abu Dhabi Grand Prix
+1,M29 → H29,113.7,114.8,4.38,4.38,yas_marina,Abu Dhabi Grand Prix
+2,S18 → M20 → M20,112.8,115,4.59,3.511,yas_marina,Abu Dhabi Grand Prix
+1,S32 → H40,115,120.3,0,4.883,zandvoort,Dutch Grand Prix
+2,S24 → S24 → M24,110.1,120.7,0.425,0,zandvoort,Dutch Grand Prix
+2,S23 → S23 → H26,110.3,120.9,0.6044,0.1794,zandvoort,Dutch Grand Prix
+1,M34 → H38,117.1,122.4,2.09,6.973,zandvoort,Dutch Grand Prix
+1,S35 → M37,117.4,122.7,2.372,7.255,zandvoort,Dutch Grand Prix
+2,S24 → M24 → M24,113.1,123.7,3.376,2.951,zandvoort,Dutch Grand Prix

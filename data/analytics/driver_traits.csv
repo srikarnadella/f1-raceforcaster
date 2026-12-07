@@ -1788,24 +1788,24 @@ season,round,circuit_id,race_name,format,driver_id,deg_s_per_lap,consistency_s,s
 2026,22,losail,Qatar Grand Prix,conventional,russell,0.086724,0.31558,51
 2026,22,losail,Qatar Grand Prix,conventional,sainz,0.010902,0.71571,51
 2026,22,losail,Qatar Grand Prix,conventional,stroll,0.20369,1.0787,18
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,albon,0.13365,0.7674,47
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,alonso,0.14324,0.53477,50
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,antonelli,0.094946,0.20735,48
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bearman,0.089525,0.25748,51
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bortoleto,0.15247,0.25175,24
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bottas,0.16754,0.55145,20
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,colapinto,0.13173,0.19505,47
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,gasly,0.078137,0.27349,51
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hadjar,0.13548,0.37169,47
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hamilton,0.13333,0.35353,46
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hulkenberg,0.080862,0.36277,50
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,lawson,0.044669,0.43298,49
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,leclerc,0.11511,0.36252,49
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,max_verstappen,0.13611,0.26163,46
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,norris,0.10573,0.37447,47
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,perez,0.18367,0.84342,48
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,piastri,0.090917,0.23489,50
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,rafael_camara,0.12498,0.43703,44
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,russell,0.093649,0.41931,46
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,sainz,0.10644,0.70306,48
-2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,stroll,0.070129,0.51866,44
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,albon,0.13019,0.75937,48
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,alonso,0.13957,0.53217,51
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,antonelli,0.089842,0.20665,49
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bearman,0.074553,0.18027,51
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bortoleto,0.15457,0.24886,25
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,bottas,0.17089,0.5661,21
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,colapinto,0.12946,0.19892,48
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,gasly,0.071128,0.27063,52
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hadjar,0.13103,0.37677,48
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hamilton,0.12737,0.35037,47
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,hulkenberg,0.075137,0.35875,51
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,lawson,0.037667,0.43672,50
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,leclerc,0.10908,0.35774,50
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,max_verstappen,0.13297,0.25564,47
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,norris,0.099825,0.37044,48
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,perez,0.18037,0.84286,49
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,piastri,0.085578,0.23486,51
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,rafael_camara,0.12173,0.43145,47
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,russell,0.087272,0.41749,47
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,sainz,0.10392,0.69606,49
+2026,23,yas_marina,Abu Dhabi Grand Prix,conventional,stroll,0.070203,0.50767,46
