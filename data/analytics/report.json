@@ -110,7 +110,7 @@
     "metric": "race_deg_medium",
     "new_era": 2026,
     "old_era": 2022,
-    "factor": 0.9519420181872095,
+    "factor": 0.9519420181872094,
     "raw_factor": 0.9230857724667116,
     "lo": 0.7083187737622254,
     "hi": 1.2168937470166818,
@@ -224,16 +224,16 @@
   },
   "races": 70,
   "shap_mean_abs": {
-   "fp_longrun_gap": 0.0574193626871353,
-   "is_sprint": 0.014663185271067244,
-   "quali_gap_pct": 0.3024971054529399,
-   "race_track_temp": 0.0412643312715625,
-   "share_fast": 0.04608122108284712,
-   "share_slow": 0.04671349293975655,
-   "share_straight": 0.04302443557894254,
-   "team_deg_prior": 0.03060416957510338,
-   "team_racepace_prior": 0.411048902062382,
-   "team_rmq_prior": 0.01684062555113936
+   "fp_longrun_gap": 0.057419362687563515,
+   "is_sprint": 0.014663185272124686,
+   "quali_gap_pct": 0.30249710545259073,
+   "race_track_temp": 0.04126433127087239,
+   "share_fast": 0.04608122108303998,
+   "share_slow": 0.04671349293932965,
+   "share_straight": 0.04302443557649427,
+   "team_deg_prior": 0.030604169575660003,
+   "team_racepace_prior": 0.41104890206167577,
+   "team_rmq_prior": 0.0168406255520054
   }
  }
 }

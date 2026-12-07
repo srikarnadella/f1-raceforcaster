@@ -56,7 +56,7 @@
    "quali_gap": 0.3168,
    "race_pace_gap": 0.0921,
    "best_finish": 2,
-   "points": 30.0,
+   "points": 28.0,
    "race_minus_quali": -0.2247
   },
   {
@@ -64,7 +64,7 @@
    "quali_gap": 0.1394,
    "race_pace_gap": 0.0,
    "best_finish": 3,
-   "points": 25.0,
+   "points": 27.0,
    "race_minus_quali": -0.1394
   },
   {
@@ -93,8 +93,8 @@
   }
  ],
  "race_model": {
-  "fuel": -0.0478926088044318,
-  "deg": 0.08345513959211814,
+  "fuel": -0.04789260880441853,
+  "deg": 0.08345513959205786,
   "neutral_laps": 2,
   "median_stops": 2.0
  },
@@ -142,20 +142,6 @@
    "status": "Finished"
   },
   {
-   "code": "NOR",
-   "constructor_id": "mclaren",
-   "start_pos": 7.0,
-   "quali_gap": 0.4205,
-   "race_pace_gap": 0.0921,
-   "n_clean": 34.0,
-   "n_traffic": 18.0,
-   "stops": 1.0,
-   "exp_pos": 6.2358,
-   "p_win": 0.0762,
-   "position": 4,
-   "status": "Finished"
-  },
-  {
    "code": "RUS",
    "constructor_id": "mercedes",
    "start_pos": 3.0,
@@ -166,6 +152,20 @@
    "stops": 2.0,
    "exp_pos": 5.2801,
    "p_win": 0.0694,
+   "position": 4,
+   "status": "Finished"
+  },
+  {
+   "code": "NOR",
+   "constructor_id": "mclaren",
+   "start_pos": 7.0,
+   "quali_gap": 0.4205,
+   "race_pace_gap": 0.0921,
+   "n_clean": 34.0,
+   "n_traffic": 18.0,
+   "stops": 1.0,
+   "exp_pos": 6.2358,
+   "p_win": 0.0762,
    "position": 5,
    "status": "Finished"
   },

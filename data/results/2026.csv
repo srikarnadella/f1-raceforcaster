@@ -486,8 +486,8 @@ season,round,race_name,date,circuit_id,format,driver_id,code,constructor_id,numb
 2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,max_verstappen,VER,red_bull,3,4.0,84.635,84.17099999999999,84.164,,,0.0,4,1,1,True,Finished,25.0,58
 2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,piastri,PIA,mclaren,81,5.0,85.02799999999999,84.36,84.22200000000001,,,0.0,5,2,2,True,Finished,18.0,58
 2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,antonelli,ANT,mercedes,12,2.0,85.142,84.69200000000001,84.07300000000001,,,0.0,2,3,3,True,Finished,15.0,58
-2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,norris,NOR,mclaren,1,7.0,85.303,84.53399999999999,84.309,,,0.0,7,4,4,True,Finished,12.0,58
-2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,russell,RUS,mercedes,63,3.0,84.965,84.495,84.16,,,0.0,3,5,5,True,Finished,10.0,58
+2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,russell,RUS,mercedes,63,3.0,84.965,84.495,84.16,,,0.0,3,4,4,True,Finished,12.0,58
+2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,norris,NOR,mclaren,1,7.0,85.303,84.53399999999999,84.309,,,0.0,7,5,5,True,Finished,10.0,58
 2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,hamilton,HAM,ferrari,44,6.0,85.0,84.578,84.225,,,0.0,6,6,6,True,Finished,8.0,58
 2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,leclerc,LEC,ferrari,16,8.0,84.98,84.648,84.39,,,0.0,8,7,7,True,Finished,6.0,58
 2026,23,Abu Dhabi Grand Prix,2026-12-06,yas_marina,conventional,hadjar,HAD,red_bull,6,1.0,84.544,84.11,83.956,,,0.0,1,8,8,True,Finished,4.0,58

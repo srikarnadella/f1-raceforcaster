@@ -8379,8 +8379,8 @@
     "driver_id": "russell",
     "code": "RUS",
     "constructor_id": "mercedes",
-    "points": 292.0,
-    "exp_points": 292.0,
+    "points": 294.0,
+    "exp_points": 294.0,
     "p_title": 0.0,
     "rank_dist": [
      0.0,
@@ -8411,8 +8411,8 @@
     "driver_id": "norris",
     "code": "NOR",
     "constructor_id": "mclaren",
-    "points": 286.0,
-    "exp_points": 286.0,
+    "points": 284.0,
+    "exp_points": 284.0,
     "p_title": 0.0,
     "rank_dist": [
      0.0,
@@ -9019,8 +9019,8 @@
   "constructors": [
    {
     "constructor_id": "mercedes",
-    "points": 734.0,
-    "exp_points": 734.0,
+    "points": 736.0,
+    "exp_points": 736.0,
     "p_title": 1.0,
     "rank_dist": [
      1.0,
@@ -9056,9 +9056,9 @@
     ]
    },
    {
-    "constructor_id": "mclaren",
-    "points": 486.0,
-    "exp_points": 486.0,
+    "constructor_id": "red_bull",
+    "points": 485.0,
+    "exp_points": 485.0,
     "p_title": 0.0,
     "rank_dist": [
      0.0,
@@ -9075,9 +9075,9 @@
     ]
    },
    {
-    "constructor_id": "red_bull",
-    "points": 485.0,
-    "exp_points": 485.0,
+    "constructor_id": "mclaren",
+    "points": 484.0,
+    "exp_points": 484.0,
     "p_title": 0.0,
     "rank_dist": [
      0.0,
