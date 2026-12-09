@@ -1,96 +1,96 @@
 {
  "note": "agree = Spearman with the classified finishing order, averaged over races (95% CI by bootstrap over races); repeat = team rank correlation between consecutive races of a season.",
- "weekends": 92,
+ "weekends": 93,
  "methods": {
   "raw_median": {
    "group": "race pace (after the race)",
-   "agree_spearman": 0.838,
+   "agree_spearman": 0.839,
    "agree_ci": [
-    0.81,
-    0.863
+    0.811,
+    0.865
    ],
-   "repeat_spearman": 0.739,
-   "races": 92
+   "repeat_spearman": 0.741,
+   "races": 93
   },
   "green_median": {
    "group": "race pace (after the race)",
-   "agree_spearman": 0.823,
+   "agree_spearman": 0.824,
    "agree_ci": [
-    0.794,
-    0.85
+    0.797,
+    0.851
    ],
-   "repeat_spearman": 0.734,
-   "races": 92
+   "repeat_spearman": 0.736,
+   "races": 93
   },
   "clean_median": {
    "group": "race pace (after the race)",
-   "agree_spearman": 0.718,
+   "agree_spearman": 0.719,
    "agree_ci": [
-    0.681,
-    0.752
+    0.683,
+    0.755
    ],
-   "repeat_spearman": 0.595,
-   "races": 92
+   "repeat_spearman": 0.597,
+   "races": 93
   },
   "corrected": {
    "group": "race pace (after the race)",
-   "agree_spearman": 0.834,
+   "agree_spearman": 0.835,
    "agree_ci": [
     0.805,
-    0.862
+    0.864
    ],
-   "repeat_spearman": 0.736,
-   "races": 92
+   "repeat_spearman": 0.738,
+   "races": 93
   },
   "quali_position": {
    "group": "pre-race (predictive)",
-   "agree_spearman": 0.759,
+   "agree_spearman": 0.76,
    "agree_ci": [
-    0.721,
-    0.793
+    0.724,
+    0.795
    ],
-   "repeat_spearman": 0.714,
-   "races": 92
+   "repeat_spearman": 0.717,
+   "races": 93
   },
   "quali_best": {
    "group": "pre-race (predictive)",
-   "agree_spearman": 0.768,
+   "agree_spearman": 0.769,
    "agree_ci": [
-    0.731,
-    0.802
+    0.733,
+    0.803
    ],
-   "repeat_spearman": 0.72,
-   "races": 91
+   "repeat_spearman": 0.723,
+   "races": 92
   },
   "quali_ideal": {
    "group": "pre-race (predictive)",
-   "agree_spearman": 0.767,
+   "agree_spearman": 0.769,
    "agree_ci": [
-    0.73,
-    0.804
+    0.733,
+    0.803
    ],
-   "repeat_spearman": 0.717,
-   "races": 91
+   "repeat_spearman": 0.72,
+   "races": 92
   },
   "fp_best": {
    "group": "pre-race (predictive)",
-   "agree_spearman": 0.624,
+   "agree_spearman": 0.627,
    "agree_ci": [
-    0.576,
-    0.671
+    0.578,
+    0.674
    ],
-   "repeat_spearman": 0.605,
-   "races": 92
+   "repeat_spearman": 0.608,
+   "races": 93
   },
   "fp_longrun": {
    "group": "pre-race (predictive)",
-   "agree_spearman": 0.435,
+   "agree_spearman": 0.441,
    "agree_ci": [
-    0.366,
-    0.501
+    0.373,
+    0.507
    ],
-   "repeat_spearman": 0.329,
-   "races": 72
+   "repeat_spearman": 0.335,
+   "races": 73
   },
   "sprint_pace": {
    "group": "pre-race (predictive)",

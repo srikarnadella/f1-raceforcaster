@@ -1,13 +1,13 @@
 {
- "races": 174,
- "hit_rate": 0.5459770114942529,
- "mean_p_winner": 0.4105709770114942,
- "mean_fav_p": 0.539131896551724,
+ "races": 175,
+ "hit_rate": 0.5428571428571428,
+ "mean_p_winner": 0.40892428571428563,
+ "mean_fav_p": 0.5380297142857142,
  "miss_causes": {
   "safety-car race reshuffled it": 21,
   "favourite's teammate won": 18,
+  "winner started P4 or lower": 16,
   "another front-runner was faster on the day": 15,
-  "winner started P4 or lower": 15,
   "favourite did not finish": 10
  },
  "calibration": [
@@ -19,9 +19,9 @@
   },
   {
    "fav_bucket": "(0.3, 0.45]",
-   "races": 52,
-   "predicted": 0.3876528846153846,
-   "actual": 0.3076923076923077
+   "races": 53,
+   "predicted": 0.38687169811320754,
+   "actual": 0.3018867924528302
   },
   {
    "fav_bucket": "(0.45, 0.6]",
@@ -60,8 +60,8 @@
   },
   {
    "winner_start (6 = 6+)": 4,
-   "races": 9,
-   "mean_p_given_to_winner": 0.11125555555555557
+   "races": 10,
+   "mean_p_given_to_winner": 0.11237000000000001
   },
   {
    "winner_start (6 = 6+)": 5,
@@ -126,10 +126,10 @@
   },
   {
    "season": 2026,
-   "races": 22,
-   "hit_rate": 0.5909090909090909,
-   "winner_p": 0.4132727272727273,
-   "fav_p": 0.5131295454545455
+   "races": 23,
+   "hit_rate": 0.5652173913043478,
+   "winner_p": 0.40062608695652174,
+   "fav_p": 0.5058739130434783
   }
  ],
  "worst_misses": [
@@ -351,7 +351,7 @@
   }
  ],
  "notes": [
-  "The favourite won 55% of 174 races while being given 54% on average: well-confident.",
-  "Most common miss: safety-car race reshuffled it (21 of 79 misses)."
+  "The favourite won 54% of 175 races while being given 54% on average: well-confident.",
+  "Most common miss: safety-car race reshuffled it (21 of 80 misses)."
  ]
 }
